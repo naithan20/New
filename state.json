@@ -6,23 +6,13 @@
   "currentSymbol": "STEADY",
   "entryPriceUsd": 0.0001787,
   "entryNotionalGbp": 9.755625751472484e-139,
-  "peakNotionalGbp": 1.2960187763847608e-138,
+  "peakNotionalGbp": 1.5924544105789164e-138,
   "realisedNotionalGbp": 9.90418858017511e-139,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 2,
   "tradeDate": "2026-11-28",
   "tradeCount": 247,
   "journal": [
-    {
-      "at": "2026-11-17T13:10:09.866Z",
-      "action": "ROTATE",
-      "from": "LEOSTAR",
-      "to": "SOYOUARE",
-      "notionalGbp": 0,
-      "currentScore": 32,
-      "candidateScore": 65,
-      "reason": "Risk exit triggered at -91.2% P/L; best eligible destination selected"
-    },
     {
       "at": "2026-11-17T13:20:11.870Z",
       "action": "HOLD",
@@ -1673,6 +1663,14 @@
       "notionalGbp": 0,
       "currentScore": 71,
       "candidateScore": 62,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-11-28T19:11:53.870Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 80,
+      "candidateScore": 60,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
