@@ -6,21 +6,13 @@
   "currentSymbol": "STEADY",
   "entryPriceUsd": 0.0001787,
   "entryNotionalGbp": 9.755625751472484e-139,
-  "peakNotionalGbp": 1.5924544105789164e-138,
+  "peakNotionalGbp": 1.92983419314243e-138,
   "realisedNotionalGbp": 9.90418858017511e-139,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 2,
   "tradeDate": "2026-11-28",
   "tradeCount": 247,
   "journal": [
-    {
-      "at": "2026-11-17T13:20:11.870Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 35,
-      "candidateScore": 73,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-17T13:30:13.875Z",
       "action": "HOLD",
@@ -1671,6 +1663,14 @@
       "notionalGbp": 0,
       "currentScore": 80,
       "candidateScore": 60,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-11-28T19:21:56.315Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 91,
+      "candidateScore": 54,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
