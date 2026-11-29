@@ -14,14 +14,6 @@
   "tradeCount": 251,
   "journal": [
     {
-      "at": "2026-11-17T23:03:07.077Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 3,
-      "candidateScore": 56,
-      "reason": "Daily trade cap reached"
-    },
-    {
       "at": "2026-11-18T04:11:32.563Z",
       "action": "ROTATE",
       "from": "SOYOUARE",
@@ -1679,6 +1671,14 @@
       "notionalGbp": 0,
       "currentScore": 55,
       "candidateScore": 51,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-11-29T08:49:25.711Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 49,
+      "candidateScore": 58,
       "reason": "Daily trade cap reached"
     }
   ]
