@@ -6,21 +6,13 @@
   "currentSymbol": "SIS",
   "entryPriceUsd": 0.003082,
   "entryNotionalGbp": 1.1339770081571219e-138,
-  "peakNotionalGbp": 1.1339770081571219e-138,
+  "peakNotionalGbp": 1.1431753940117383e-138,
   "realisedNotionalGbp": 1.1512456935605299e-138,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 3,
   "tradeDate": "2026-11-29",
   "tradeCount": 251,
   "journal": [
-    {
-      "at": "2026-11-18T04:31:37.950Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 54,
-      "candidateScore": 59,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-11-18T04:41:40.618Z",
       "action": "ROTATE",
@@ -1677,6 +1669,14 @@
       "notionalGbp": 0,
       "currentScore": 52,
       "candidateScore": 56,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-11-29T09:19:32.741Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 49,
+      "candidateScore": 60,
       "reason": "Daily trade cap reached"
     }
   ]
