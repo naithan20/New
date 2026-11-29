@@ -14,14 +14,6 @@
   "tradeCount": 251,
   "journal": [
     {
-      "at": "2026-11-18T05:01:45.992Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 54,
-      "candidateScore": 65,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-11-18T13:50:36.080Z",
       "action": "ROTATE",
       "from": "GTAVI",
@@ -1675,6 +1667,14 @@
       "notionalGbp": 0,
       "currentScore": 0,
       "candidateScore": 64,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-11-29T17:52:30.542Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 69,
       "reason": "Daily trade cap reached"
     }
   ]
