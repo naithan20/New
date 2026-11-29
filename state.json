@@ -14,16 +14,6 @@
   "tradeCount": 251,
   "journal": [
     {
-      "at": "2026-11-18T04:41:40.618Z",
-      "action": "ROTATE",
-      "from": "JALU",
-      "to": "GTAVI",
-      "notionalGbp": 0,
-      "currentScore": 49,
-      "candidateScore": 57,
-      "reason": "Risk exit triggered at -25.3% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-11-18T04:51:43.453Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1677,6 +1667,14 @@
       "notionalGbp": 0,
       "currentScore": 49,
       "candidateScore": 60,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-11-29T09:29:34.952Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 51,
+      "candidateScore": 54,
       "reason": "Daily trade cap reached"
     }
   ]
