@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-  "currentSymbol": "BRUH",
-  "entryPriceUsd": 0.01325,
-  "entryNotionalGbp": 1.5355050717795304e-138,
-  "peakNotionalGbp": 1.5355050717795304e-138,
-  "realisedNotionalGbp": 1.5588883977457163e-138,
+  "currentToken": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
+  "currentSymbol": "BITGOIN",
+  "entryPriceUsd": 12993.27,
+  "entryNotionalGbp": 1.475168645771087e-138,
+  "peakNotionalGbp": 1.475168645771087e-138,
+  "realisedNotionalGbp": 1.4976331429148094e-138,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 0,
+  "tradesToday": 1,
   "tradeDate": "2026-11-29",
-  "tradeCount": 248,
+  "tradeCount": 249,
   "journal": [
-    {
-      "at": "2026-11-17T14:00:20.018Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 47,
-      "candidateScore": 62,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-17T22:12:55.623Z",
       "action": "HOLD",
@@ -1674,6 +1666,16 @@
       "currentScore": 46,
       "candidateScore": 57,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-11-29T00:39:33.157Z",
+      "action": "ROTATE",
+      "from": "BRUH",
+      "to": "BITGOIN",
+      "notionalGbp": 0,
+      "currentScore": 44,
+      "candidateScore": 70,
+      "reason": "Candidate advantage 26 points"
     }
   ]
 }
