@@ -14,16 +14,6 @@
   "tradeCount": 251,
   "journal": [
     {
-      "at": "2026-11-18T13:50:36.080Z",
-      "action": "ROTATE",
-      "from": "GTAVI",
-      "to": "DIGS",
-      "notionalGbp": 0,
-      "currentScore": 39,
-      "candidateScore": 61,
-      "reason": "Risk exit triggered at -39.8% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-11-18T14:00:39.204Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1675,6 +1665,14 @@
       "notionalGbp": 0,
       "currentScore": 0,
       "candidateScore": 69,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-11-29T18:02:32.878Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 58,
       "reason": "Daily trade cap reached"
     }
   ]
