@@ -14,16 +14,6 @@
   "tradeCount": 251,
   "journal": [
     {
-      "at": "2026-11-18T04:11:32.563Z",
-      "action": "ROTATE",
-      "from": "SOYOUARE",
-      "to": "JALU",
-      "notionalGbp": 0,
-      "currentScore": 14,
-      "candidateScore": 71,
-      "reason": "Risk exit triggered at -73.4% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-11-18T04:21:35.324Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1679,6 +1669,14 @@
       "notionalGbp": 0,
       "currentScore": 49,
       "candidateScore": 58,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-11-29T08:59:27.966Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 52,
+      "candidateScore": 82,
       "reason": "Daily trade cap reached"
     }
   ]
