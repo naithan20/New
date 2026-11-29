@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-  "currentSymbol": "STEADY",
-  "entryPriceUsd": 0.0002441,
-  "entryNotionalGbp": 1.1897354131747917e-138,
-  "peakNotionalGbp": 1.313046785371933e-138,
-  "realisedNotionalGbp": 1.2078532113449662e-138,
+  "currentToken": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump",
+  "currentSymbol": "SIS",
+  "entryPriceUsd": 0.003082,
+  "entryNotionalGbp": 1.1339770081571219e-138,
+  "peakNotionalGbp": 1.1339770081571219e-138,
+  "realisedNotionalGbp": 1.1512456935605299e-138,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 2,
+  "tradesToday": 3,
   "tradeDate": "2026-11-29",
-  "tradeCount": 250,
+  "tradeCount": 251,
   "journal": [
-    {
-      "at": "2026-11-17T22:43:02.617Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 55,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-17T22:53:04.755Z",
       "action": "HOLD",
@@ -1678,6 +1670,16 @@
       "currentScore": 45,
       "candidateScore": 49,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-11-29T01:19:41.932Z",
+      "action": "ROTATE",
+      "from": "STEADY",
+      "to": "SIS",
+      "notionalGbp": 0,
+      "currentScore": 43,
+      "candidateScore": 86,
+      "reason": "Candidate advantage 43 points"
     }
   ]
 }
