@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
-  "currentSymbol": "BITGOIN",
-  "entryPriceUsd": 12993.27,
-  "entryNotionalGbp": 1.475168645771087e-138,
-  "peakNotionalGbp": 1.475168645771087e-138,
-  "realisedNotionalGbp": 1.4976331429148094e-138,
+  "currentToken": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+  "currentSymbol": "STEADY",
+  "entryPriceUsd": 0.0002441,
+  "entryNotionalGbp": 1.1897354131747917e-138,
+  "peakNotionalGbp": 1.1897354131747917e-138,
+  "realisedNotionalGbp": 1.2078532113449662e-138,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-11-29",
-  "tradeCount": 249,
+  "tradeCount": 250,
   "journal": [
-    {
-      "at": "2026-11-17T22:12:55.623Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 58,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-17T22:22:58.188Z",
       "action": "HOLD",
@@ -1676,6 +1668,16 @@
       "currentScore": 44,
       "candidateScore": 70,
       "reason": "Candidate advantage 26 points"
+    },
+    {
+      "at": "2026-11-29T00:49:35.043Z",
+      "action": "ROTATE",
+      "from": "BITGOIN",
+      "to": "STEADY",
+      "notionalGbp": 0,
+      "currentScore": 42,
+      "candidateScore": 61,
+      "reason": "Risk exit triggered at -16.9% P/L; best eligible destination selected"
     }
   ]
 }
