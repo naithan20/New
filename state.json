@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump",
-  "currentSymbol": "MOSTO",
-  "entryPriceUsd": 0.00009013,
-  "entryNotionalGbp": 6.514887858530563e-142,
-  "peakNotionalGbp": 6.5481381460588446e-142,
-  "realisedNotionalGbp": 6.614099348761993e-142,
+  "currentToken": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+  "currentSymbol": "MoonBoy",
+  "entryPriceUsd": 0.0006344,
+  "entryNotionalGbp": 4.869896672776801e-142,
+  "peakNotionalGbp": 4.869896672776801e-142,
+  "realisedNotionalGbp": 4.944057535814011e-142,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-11-30",
-  "tradeCount": 252,
+  "tradeCount": 253,
   "journal": [
-    {
-      "at": "2026-11-18T22:30:50.321Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 45,
-      "candidateScore": 70,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-18T22:40:52.340Z",
       "action": "HOLD",
@@ -1676,6 +1668,16 @@
       "currentScore": 27,
       "candidateScore": 38,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-11-30T07:59:14.314Z",
+      "action": "ROTATE",
+      "from": "MOSTO",
+      "to": "MoonBoy",
+      "notionalGbp": 0,
+      "currentScore": 19,
+      "candidateScore": 45,
+      "reason": "Risk exit triggered at -23.0% P/L; best eligible destination selected"
     }
   ]
 }
