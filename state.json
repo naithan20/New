@@ -14,16 +14,6 @@
   "tradeCount": 253,
   "journal": [
     {
-      "at": "2026-11-19T03:45:28.418Z",
-      "action": "ROTATE",
-      "from": "GTASZN",
-      "to": "PUMP",
-      "notionalGbp": 0,
-      "currentScore": 54,
-      "candidateScore": 69,
-      "reason": "Risk exit triggered at -34.6% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-11-19T03:55:30.333Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1675,6 +1665,14 @@
       "notionalGbp": 0,
       "currentScore": 38,
       "candidateScore": 51,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-11-30T08:49:26.085Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 37,
+      "candidateScore": 49,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
