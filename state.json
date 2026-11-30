@@ -14,14 +14,6 @@
   "tradeCount": 253,
   "journal": [
     {
-      "at": "2026-11-19T03:35:26.560Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 56,
-      "candidateScore": 64,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-11-19T03:45:28.418Z",
       "action": "ROTATE",
       "from": "GTASZN",
@@ -1675,6 +1667,14 @@
       "notionalGbp": 0,
       "currentScore": 41,
       "candidateScore": 53,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-11-30T08:39:23.802Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 38,
+      "candidateScore": 51,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
