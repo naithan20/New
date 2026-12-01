@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
-  "currentSymbol": "MUUNGKEY",
-  "entryPriceUsd": 0.0001783,
-  "entryNotionalGbp": 5.936655426430955e-142,
-  "peakNotionalGbp": 5.936655426430955e-142,
-  "realisedNotionalGbp": 6.027061346630411e-142,
+  "currentToken": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
+  "currentSymbol": "FI",
+  "entryPriceUsd": 0.001028,
+  "entryNotionalGbp": 5.304398127448645e-142,
+  "peakNotionalGbp": 5.304398127448645e-142,
+  "realisedNotionalGbp": 5.385175763907254e-142,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-12-01",
-  "tradeCount": 254,
+  "tradeCount": 255,
   "journal": [
-    {
-      "at": "2026-11-19T21:24:44.469Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 48,
-      "candidateScore": 60,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-11-19T21:34:46.731Z",
       "action": "ROTATE",
@@ -1676,6 +1668,16 @@
       "currentScore": 55,
       "candidateScore": 57,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-01T11:04:52.249Z",
+      "action": "ROTATE",
+      "from": "MUUNGKEY",
+      "to": "FI",
+      "notionalGbp": 0,
+      "currentScore": 60,
+      "candidateScore": 75,
+      "reason": "Candidate advantage 15 points"
     }
   ]
 }
