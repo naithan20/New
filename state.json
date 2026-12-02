@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-  "currentSymbol": "FI",
-  "entryPriceUsd": 0.001028,
-  "entryNotionalGbp": 5.304398127448645e-142,
-  "peakNotionalGbp": 5.304398127448645e-142,
-  "realisedNotionalGbp": 5.385175763907254e-142,
+  "currentToken": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
+  "currentSymbol": "BIBBLOOP",
+  "entryPriceUsd": 0.0004539,
+  "entryNotionalGbp": 2.6508272343982923e-142,
+  "peakNotionalGbp": 2.6508272343982923e-142,
+  "realisedNotionalGbp": 2.6911951618256774e-142,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 2,
-  "tradeDate": "2026-12-01",
-  "tradeCount": 255,
+  "tradesToday": 1,
+  "tradeDate": "2026-12-02",
+  "tradeCount": 256,
   "journal": [
-    {
-      "at": "2026-11-19T22:04:53.914Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 57,
-      "candidateScore": 63,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-19T22:14:56.747Z",
       "action": "HOLD",
@@ -1676,6 +1668,16 @@
       "currentScore": 58,
       "candidateScore": 69,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-02T08:50:44.459Z",
+      "action": "ROTATE",
+      "from": "FI",
+      "to": "BIBBLOOP",
+      "notionalGbp": 0,
+      "currentScore": 44,
+      "candidateScore": 85,
+      "reason": "Risk exit triggered at -48.5% P/L; best eligible destination selected"
     }
   ]
 }
