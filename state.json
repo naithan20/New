@@ -14,16 +14,6 @@
   "tradeCount": 262,
   "journal": [
     {
-      "at": "2026-11-20T20:01:02.123Z",
-      "action": "ROTATE",
-      "from": "LOOSY",
-      "to": "HOGE",
-      "notionalGbp": 0,
-      "currentScore": 65,
-      "candidateScore": 54,
-      "reason": "Risk exit triggered at -77.1% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-11-20T20:11:05.662Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1688,6 +1678,14 @@
       "currentScore": 0,
       "candidateScore": 37,
       "reason": "Risk exit triggered at -99.9% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-04T08:09:10.235Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 34,
+      "candidateScore": 26,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
