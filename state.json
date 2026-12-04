@@ -14,16 +14,6 @@
   "tradeCount": 263,
   "journal": [
     {
-      "at": "2026-11-21T01:24:51.242Z",
-      "action": "ROTATE",
-      "from": "OGTA",
-      "to": "JENSEN",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 75,
-      "reason": "Risk exit triggered at -98.2% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-11-21T01:34:54.949Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1685,6 +1675,14 @@
       "notionalGbp": 0,
       "currentScore": 42,
       "candidateScore": 46,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-04T17:14:11.574Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 37,
+      "candidateScore": 44,
       "reason": "Daily trade cap reached"
     }
   ]
