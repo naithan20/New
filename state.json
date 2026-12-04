@@ -14,16 +14,6 @@
   "tradeCount": 263,
   "journal": [
     {
-      "at": "2026-11-20T20:51:18.327Z",
-      "action": "ROTATE",
-      "from": "HOGE",
-      "to": "OGTA",
-      "notionalGbp": 0,
-      "currentScore": 31,
-      "candidateScore": 89,
-      "reason": "Candidate advantage 58 points"
-    },
-    {
       "at": "2026-11-21T01:24:51.242Z",
       "action": "ROTATE",
       "from": "OGTA",
@@ -1688,6 +1678,14 @@
       "currentScore": 33,
       "candidateScore": 41,
       "reason": "Risk exit triggered at -12.4% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-04T17:04:08.848Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 42,
+      "candidateScore": 46,
+      "reason": "Daily trade cap reached"
     }
   ]
 }
