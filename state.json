@@ -14,14 +14,6 @@
   "tradeCount": 263,
   "journal": [
     {
-      "at": "2026-11-21T02:05:07.476Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 25,
-      "candidateScore": 62,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-11-21T02:15:10.832Z",
       "action": "ROTATE",
       "from": "DOCTORDOOM",
@@ -1681,6 +1673,14 @@
       "notionalGbp": 0,
       "currentScore": 48,
       "candidateScore": 40,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-04T23:50:17.778Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 32,
+      "candidateScore": 34,
       "reason": "Daily trade cap reached"
     }
   ]
