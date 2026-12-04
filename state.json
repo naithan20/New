@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
-  "currentSymbol": "Emmy",
-  "entryPriceUsd": 0.001749,
-  "entryNotionalGbp": 4.5387710832186806e-145,
-  "peakNotionalGbp": 4.5387710832186806e-145,
-  "realisedNotionalGbp": 4.607889424587493e-145,
+  "currentToken": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+  "currentSymbol": "CBUCKS",
+  "entryPriceUsd": 0.003777,
+  "entryNotionalGbp": 3.602969324358418e-148,
+  "peakNotionalGbp": 3.602969324358418e-148,
+  "realisedNotionalGbp": 3.6578368775212365e-148,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-12-04",
-  "tradeCount": 261,
+  "tradeCount": 262,
   "journal": [
-    {
-      "at": "2026-11-20T12:13:54.212Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 69,
-      "candidateScore": 63,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-11-20T20:01:02.123Z",
       "action": "ROTATE",
@@ -1686,6 +1678,16 @@
       "currentScore": 18,
       "candidateScore": 55,
       "reason": "Risk exit triggered at -43.5% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-04T07:59:07.260Z",
+      "action": "ROTATE",
+      "from": "Emmy",
+      "to": "CBUCKS",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 37,
+      "reason": "Risk exit triggered at -99.9% P/L; best eligible destination selected"
     }
   ]
 }
