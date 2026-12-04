@@ -14,14 +14,6 @@
   "tradeCount": 263,
   "journal": [
     {
-      "at": "2026-11-21T01:34:54.949Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 51,
-      "candidateScore": 53,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-11-21T01:44:58.042Z",
       "action": "ROTATE",
       "from": "JENSEN",
@@ -1683,6 +1675,14 @@
       "notionalGbp": 0,
       "currentScore": 37,
       "candidateScore": 44,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-04T17:24:14.329Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 55,
+      "candidateScore": 40,
       "reason": "Daily trade cap reached"
     }
   ]
