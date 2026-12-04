@@ -14,16 +14,6 @@
   "tradeCount": 263,
   "journal": [
     {
-      "at": "2026-11-21T01:44:58.042Z",
-      "action": "ROTATE",
-      "from": "JENSEN",
-      "to": "DOCTORDOOM",
-      "notionalGbp": 0,
-      "currentScore": 57,
-      "candidateScore": 69,
-      "reason": "Candidate advantage 12 points"
-    },
-    {
       "at": "2026-11-21T01:55:04.105Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1683,6 +1673,14 @@
       "notionalGbp": 0,
       "currentScore": 55,
       "candidateScore": 40,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-04T17:34:18.563Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 55,
+      "candidateScore": 39,
       "reason": "Daily trade cap reached"
     }
   ]
