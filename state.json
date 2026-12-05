@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
-  "currentSymbol": "Seg",
-  "entryPriceUsd": 0.0002289,
-  "entryNotionalGbp": 2.6003225860402598e-148,
-  "peakNotionalGbp": 3.0604058745270684e-148,
-  "realisedNotionalGbp": 2.6399214071474718e-148,
+  "currentToken": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
+  "currentSymbol": "XMAS",
+  "entryPriceUsd": 0.000968,
+  "entryNotionalGbp": 1.3380507422383858e-150,
+  "peakNotionalGbp": 1.3380507422383858e-150,
+  "realisedNotionalGbp": 1.3584271494805948e-150,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-12-05",
-  "tradeCount": 264,
+  "tradeCount": 265,
   "journal": [
-    {
-      "at": "2026-11-21T10:18:46.325Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 43,
-      "candidateScore": 58,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-21T10:28:48.014Z",
       "action": "HOLD",
@@ -1682,6 +1674,16 @@
       "currentScore": 62,
       "candidateScore": 37,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-05T07:30:16.846Z",
+      "action": "ROTATE",
+      "from": "Seg",
+      "to": "XMAS",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 38,
+      "reason": "Risk exit triggered at -99.5% P/L; best eligible destination selected"
     }
   ]
 }
