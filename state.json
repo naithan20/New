@@ -6,21 +6,13 @@
   "currentSymbol": "Seg",
   "entryPriceUsd": 0.0002289,
   "entryNotionalGbp": 2.6003225860402598e-148,
-  "peakNotionalGbp": 2.6003225860402598e-148,
+  "peakNotionalGbp": 3.0604058745270684e-148,
   "realisedNotionalGbp": 2.6399214071474718e-148,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-05",
   "tradeCount": 264,
   "journal": [
-    {
-      "at": "2026-11-21T09:48:40.677Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 52,
-      "candidateScore": 66,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-21T09:58:42.599Z",
       "action": "HOLD",
@@ -1682,6 +1674,14 @@
       "currentScore": 45,
       "candidateScore": 57,
       "reason": "Risk exit triggered at -12.5% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-05T00:20:28.530Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 69,
+      "candidateScore": 40,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
