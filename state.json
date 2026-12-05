@@ -6,21 +6,13 @@
   "currentSymbol": "P=U55Y",
   "entryPriceUsd": 0.0003081,
   "entryNotionalGbp": 1.0982483465173841e-150,
-  "peakNotionalGbp": 1.0982483465173841e-150,
+  "peakNotionalGbp": 1.460410086232302e-150,
   "realisedNotionalGbp": 1.114972940626786e-150,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 3,
   "tradeDate": "2026-12-05",
   "tradeCount": 266,
   "journal": [
-    {
-      "at": "2026-11-21T18:13:37.702Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 49,
-      "candidateScore": 59,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-21T23:05:39.518Z",
       "action": "HOLD",
@@ -1686,6 +1678,14 @@
       "currentScore": 48,
       "candidateScore": 66,
       "reason": "Risk exit triggered at -15.4% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-05T17:15:19.385Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 85,
+      "candidateScore": 39,
+      "reason": "Daily trade cap reached"
     }
   ]
 }
