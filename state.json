@@ -6,21 +6,13 @@
   "currentSymbol": "P=U55Y",
   "entryPriceUsd": 0.0003081,
   "entryNotionalGbp": 1.0982483465173841e-150,
-  "peakNotionalGbp": 1.4661134207160018e-150,
+  "peakNotionalGbp": 1.628658453501437e-150,
   "realisedNotionalGbp": 1.114972940626786e-150,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 3,
   "tradeDate": "2026-12-05",
   "tradeCount": 266,
   "journal": [
-    {
-      "at": "2026-11-21T23:35:46.904Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 54,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-21T23:45:48.916Z",
       "action": "HOLD",
@@ -1685,6 +1677,14 @@
       "notionalGbp": 0,
       "currentScore": 61,
       "candidateScore": 48,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-05T17:55:28.485Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 79,
+      "candidateScore": 39,
       "reason": "Daily trade cap reached"
     }
   ]
