@@ -14,16 +14,6 @@
   "tradeCount": 266,
   "journal": [
     {
-      "at": "2026-11-22T03:03:40.674Z",
-      "action": "ROTATE",
-      "from": "JENSEN",
-      "to": "PushCoin",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 70,
-      "reason": "Risk exit triggered at -99.9% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-11-22T03:13:43.284Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1685,6 +1675,14 @@
       "notionalGbp": 0,
       "currentScore": 37,
       "candidateScore": 48,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-05T23:30:57.293Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 38,
+      "candidateScore": 40,
       "reason": "Daily trade cap reached"
     }
   ]
