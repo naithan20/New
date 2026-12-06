@@ -6,23 +6,13 @@
   "currentSymbol": "XMAS",
   "entryPriceUsd": 0.001175,
   "entryNotionalGbp": 3.87346238961314e-153,
-  "peakNotionalGbp": 3.87346238961314e-153,
+  "peakNotionalGbp": 4.11081497859369e-153,
   "realisedNotionalGbp": 3.9324491265108024e-153,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-06",
   "tradeCount": 267,
   "journal": [
-    {
-      "at": "2026-11-22T11:09:27.233Z",
-      "action": "ROTATE",
-      "from": "PushCoin",
-      "to": "BLOB",
-      "notionalGbp": 0,
-      "currentScore": 51,
-      "candidateScore": 63,
-      "reason": "Risk exit triggered at -27.0% P/L; best eligible destination selected"
-    },
     {
       "at": "2026-11-22T11:19:29.053Z",
       "action": "ROTATE",
@@ -1685,6 +1675,14 @@
       "notionalGbp": 0,
       "currentScore": 33,
       "candidateScore": 48,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-06T07:38:08.221Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 59,
+      "candidateScore": 53,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
