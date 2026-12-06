@@ -14,16 +14,6 @@
   "tradeCount": 267,
   "journal": [
     {
-      "at": "2026-11-22T11:19:29.053Z",
-      "action": "ROTATE",
-      "from": "BLOB",
-      "to": "PushCoin",
-      "notionalGbp": 0,
-      "currentScore": 49,
-      "candidateScore": 70,
-      "reason": "Candidate advantage 21 points"
-    },
-    {
       "at": "2026-11-22T11:29:30.704Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1683,6 +1673,14 @@
       "notionalGbp": 0,
       "currentScore": 59,
       "candidateScore": 53,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-06T07:48:10.832Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 44,
+      "candidateScore": 55,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
