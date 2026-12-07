@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
-  "currentSymbol": "NYSE",
-  "entryPriceUsd": 0.0001138,
-  "entryNotionalGbp": 4.4980821587667205e-153,
-  "peakNotionalGbp": 4.4980821587667205e-153,
-  "realisedNotionalGbp": 4.566580871844386e-153,
+  "currentToken": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+  "currentSymbol": "LAURA",
+  "entryPriceUsd": 0.003899,
+  "entryNotionalGbp": 5.464777031236778e-155,
+  "peakNotionalGbp": 5.464777031236778e-155,
+  "realisedNotionalGbp": 5.547996986027186e-155,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 0,
+  "tradesToday": 1,
   "tradeDate": "2026-12-07",
-  "tradeCount": 269,
+  "tradeCount": 270,
   "journal": [
-    {
-      "at": "2026-11-23T01:26:19.037Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 51,
-      "candidateScore": 63,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-23T01:36:21.946Z",
       "action": "HOLD",
@@ -1680,6 +1672,16 @@
       "currentScore": 44,
       "candidateScore": 49,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-07T07:52:46.953Z",
+      "action": "ROTATE",
+      "from": "NYSE",
+      "to": "LAURA",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 66,
+      "reason": "Risk exit triggered at -98.7% P/L; best eligible destination selected"
     }
   ]
 }
