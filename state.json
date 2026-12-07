@@ -6,21 +6,13 @@
   "currentSymbol": "LAURA",
   "entryPriceUsd": 0.003899,
   "entryNotionalGbp": 5.464777031236778e-155,
-  "peakNotionalGbp": 5.787141411125072e-155,
+  "peakNotionalGbp": 5.910480826038855e-155,
   "realisedNotionalGbp": 5.547996986027186e-155,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-07",
   "tradeCount": 270,
   "journal": [
-    {
-      "at": "2026-11-23T09:05:43.618Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 42,
-      "candidateScore": 58,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-23T09:15:45.740Z",
       "action": "HOLD",
@@ -1681,6 +1673,14 @@
       "notionalGbp": 0,
       "currentScore": 50,
       "candidateScore": 55,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-07T08:22:55.133Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 60,
+      "candidateScore": 56,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
