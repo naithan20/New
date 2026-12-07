@@ -9,20 +9,10 @@
   "peakNotionalGbp": 4.4980821587667205e-153,
   "realisedNotionalGbp": 4.566580871844386e-153,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 3,
-  "tradeDate": "2026-12-06",
+  "tradesToday": 0,
+  "tradeDate": "2026-12-07",
   "tradeCount": 269,
   "journal": [
-    {
-      "at": "2026-11-23T01:16:16.187Z",
-      "action": "ROTATE",
-      "from": "DESSA",
-      "to": "COPIUM",
-      "notionalGbp": 0,
-      "currentScore": 46,
-      "candidateScore": 56,
-      "reason": "Risk exit triggered at -16.8% P/L; best eligible destination selected"
-    },
     {
       "at": "2026-11-23T01:26:19.037Z",
       "action": "HOLD",
@@ -1682,6 +1672,14 @@
       "currentScore": 55,
       "candidateScore": 59,
       "reason": "Risk exit triggered at 24.0% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-07T00:06:00.735Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 44,
+      "candidateScore": 49,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
