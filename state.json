@@ -6,21 +6,13 @@
   "currentSymbol": "URANUS",
   "entryPriceUsd": 0.0001838,
   "entryNotionalGbp": 3.853016669362134e-161,
-  "peakNotionalGbp": 3.853016669362134e-161,
+  "peakNotionalGbp": 3.993469398876423e-161,
   "realisedNotionalGbp": 3.911692050113841e-161,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 2,
   "tradeDate": "2026-12-08",
   "tradeCount": 274,
   "journal": [
-    {
-      "at": "2026-11-24T06:46:27.412Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 46,
-      "candidateScore": 57,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-11-24T17:31:41.843Z",
       "action": "ROTATE",
@@ -1690,6 +1682,14 @@
       "currentScore": 0,
       "candidateScore": 51,
       "reason": "Risk exit triggered at -99.8% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-08T20:27:20.465Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 57,
+      "candidateScore": 47,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
