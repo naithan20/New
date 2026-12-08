@@ -6,21 +6,13 @@
   "currentSymbol": "Flokimas",
   "entryPriceUsd": 0.0006691,
   "entryNotionalGbp": 1.924091753368721e-158,
-  "peakNotionalGbp": 1.924091753368721e-158,
+  "peakNotionalGbp": 2.008060486291104e-158,
   "realisedNotionalGbp": 1.95339264301393e-158,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-08",
   "tradeCount": 273,
   "journal": [
-    {
-      "at": "2026-11-23T22:04:40.364Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 41,
-      "candidateScore": 73,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-24T05:56:15.683Z",
       "action": "HOLD",
@@ -1688,6 +1680,14 @@
       "currentScore": 0,
       "candidateScore": 61,
       "reason": "Risk exit triggered at -99.9% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-08T07:46:24.875Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 62,
+      "candidateScore": 35,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
