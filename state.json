@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
-  "currentSymbol": "LAURA",
-  "entryPriceUsd": 0.001368,
-  "entryNotionalGbp": 1.5511350274953677e-155,
-  "peakNotionalGbp": 1.8425397804678158e-155,
-  "realisedNotionalGbp": 1.574756373091744e-155,
+  "currentToken": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
+  "currentSymbol": "Flokimas",
+  "entryPriceUsd": 0.0006691,
+  "entryNotionalGbp": 1.924091753368721e-158,
+  "peakNotionalGbp": 1.924091753368721e-158,
+  "realisedNotionalGbp": 1.95339264301393e-158,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 3,
-  "tradeDate": "2026-12-07",
-  "tradeCount": 272,
+  "tradesToday": 1,
+  "tradeDate": "2026-12-08",
+  "tradeCount": 273,
   "journal": [
-    {
-      "at": "2026-11-23T21:54:37.387Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 40,
-      "candidateScore": 72,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-23T22:04:40.364Z",
       "action": "HOLD",
@@ -1686,6 +1678,16 @@
       "currentScore": 54,
       "candidateScore": 52,
       "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-08T07:36:22.801Z",
+      "action": "ROTATE",
+      "from": "LAURA",
+      "to": "Flokimas",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 61,
+      "reason": "Risk exit triggered at -99.9% P/L; best eligible destination selected"
     }
   ]
 }
