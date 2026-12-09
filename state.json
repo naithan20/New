@@ -14,16 +14,6 @@
   "tradeCount": 275,
   "journal": [
     {
-      "at": "2026-11-25T02:18:40.684Z",
-      "action": "ROTATE",
-      "from": "DONJENSEN",
-      "to": "DongCoin",
-      "notionalGbp": 0,
-      "currentScore": 37,
-      "candidateScore": 77,
-      "reason": "Risk exit triggered at -94.7% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-11-25T02:28:43.353Z",
       "action": "ROTATE",
       "from": "DongCoin",
@@ -1690,6 +1680,14 @@
       "currentScore": 30,
       "candidateScore": 70,
       "reason": "Candidate advantage 40 points"
+    },
+    {
+      "at": "2026-12-09T06:15:40.082Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 44,
+      "candidateScore": 47,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
