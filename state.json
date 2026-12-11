@@ -6,21 +6,13 @@
   "currentSymbol": "BITPE",
   "entryPriceUsd": 0.001684,
   "entryNotionalGbp": 4.069187648465539e-163,
-  "peakNotionalGbp": 4.069187648465539e-163,
+  "peakNotionalGbp": 4.088518706177964e-163,
   "realisedNotionalGbp": 4.1311549730614607e-163,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-11",
   "tradeCount": 279,
   "journal": [
-    {
-      "at": "2026-11-25T13:20:15.807Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 51,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-25T13:30:18.117Z",
       "action": "HOLD",
@@ -1691,6 +1683,14 @@
       "notionalGbp": 0,
       "currentScore": 61,
       "candidateScore": 55,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-11T03:39:21.790Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 60,
+      "candidateScore": 62,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
