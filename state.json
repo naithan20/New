@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-  "currentSymbol": "TWO",
-  "entryPriceUsd": 0.001178,
-  "entryNotionalGbp": 3.4965390685235367e-163,
-  "peakNotionalGbp": 7.091028722158515e-163,
-  "realisedNotionalGbp": 3.5497858563690726e-163,
+  "currentToken": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+  "currentSymbol": "BITPE",
+  "entryPriceUsd": 0.001684,
+  "entryNotionalGbp": 4.069187648465539e-163,
+  "peakNotionalGbp": 4.069187648465539e-163,
+  "realisedNotionalGbp": 4.1311549730614607e-163,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 2,
-  "tradeDate": "2026-12-10",
-  "tradeCount": 278,
+  "tradesToday": 1,
+  "tradeDate": "2026-12-11",
+  "tradeCount": 279,
   "journal": [
-    {
-      "at": "2026-11-25T13:00:11.161Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 38,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-25T13:10:13.542Z",
       "action": "HOLD",
@@ -1690,6 +1682,16 @@
       "currentScore": 82,
       "candidateScore": 54,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-11T03:19:16.542Z",
+      "action": "ROTATE",
+      "from": "TWO",
+      "to": "BITPE",
+      "notionalGbp": 0,
+      "currentScore": 30,
+      "candidateScore": 66,
+      "reason": "Candidate advantage 36 points"
     }
   ]
 }
