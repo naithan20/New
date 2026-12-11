@@ -6,23 +6,13 @@
   "currentSymbol": "CBUCKS",
   "entryPriceUsd": 0.002335,
   "entryNotionalGbp": 2.140013889179103e-163,
-  "peakNotionalGbp": 2.1638427376239238e-163,
+  "peakNotionalGbp": 2.2105839403426108e-163,
   "realisedNotionalGbp": 2.172602933176754e-163,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 3,
   "tradeDate": "2026-12-11",
   "tradeCount": 281,
   "journal": [
-    {
-      "at": "2026-11-26T04:56:45.535Z",
-      "action": "ROTATE",
-      "from": "DongCoin",
-      "to": "PUMPCHAN",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 68,
-      "reason": "Risk exit triggered at -99.8% P/L; best eligible destination selected"
-    },
     {
       "at": "2026-11-26T05:06:47.468Z",
       "action": "HOLD",
@@ -1695,6 +1685,14 @@
       "notionalGbp": 0,
       "currentScore": 34,
       "candidateScore": 51,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-11T21:23:52.684Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 42,
+      "candidateScore": 43,
       "reason": "Daily trade cap reached"
     }
   ]
