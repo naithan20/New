@@ -14,14 +14,6 @@
   "tradeCount": 281,
   "journal": [
     {
-      "at": "2026-11-26T15:11:32.821Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 47,
-      "candidateScore": 58,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-11-26T15:21:36.782Z",
       "action": "ROTATE",
       "from": "PUMPCHAN",
@@ -1693,6 +1685,14 @@
       "notionalGbp": 0,
       "currentScore": 35,
       "candidateScore": 50,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-12T11:49:07.177Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 34,
+      "candidateScore": 39,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
