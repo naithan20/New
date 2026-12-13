@@ -6,23 +6,13 @@
   "currentSymbol": "JEWDOLPH",
   "entryPriceUsd": 0.00004849,
   "entryNotionalGbp": 2.150988242418011e-163,
-  "peakNotionalGbp": 2.150988242418011e-163,
+  "peakNotionalGbp": 2.685075650929309e-163,
   "realisedNotionalGbp": 2.183744408546204e-163,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-13",
   "tradeCount": 282,
   "journal": [
-    {
-      "at": "2026-11-26T23:45:54.520Z",
-      "action": "ROTATE",
-      "from": "BRUH",
-      "to": "CINU",
-      "notionalGbp": 0,
-      "currentScore": 43,
-      "candidateScore": 80,
-      "reason": "Candidate advantage 37 points"
-    },
     {
       "at": "2026-11-26T23:55:57.063Z",
       "action": "HOLD",
@@ -1694,6 +1684,14 @@
       "currentScore": 35,
       "candidateScore": 66,
       "reason": "Candidate advantage 31 points"
+    },
+    {
+      "at": "2026-12-13T03:26:30.299Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 76,
+      "candidateScore": 72,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
