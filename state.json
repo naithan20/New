@@ -14,14 +14,6 @@
   "tradeCount": 284,
   "journal": [
     {
-      "at": "2026-11-27T09:02:16.022Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 74,
-      "candidateScore": 53,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-11-27T18:51:59.791Z",
       "action": "ROTATE",
       "from": "Snowball",
@@ -1691,6 +1683,14 @@
       "notionalGbp": 0,
       "currentScore": 23,
       "candidateScore": 43,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-14T08:13:41.364Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 27,
+      "candidateScore": 49,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
