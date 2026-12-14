@@ -14,16 +14,6 @@
   "tradeCount": 284,
   "journal": [
     {
-      "at": "2026-11-27T08:42:12.207Z",
-      "action": "ROTATE",
-      "from": "JIMMY",
-      "to": "Snowball",
-      "notionalGbp": 0,
-      "currentScore": 49,
-      "candidateScore": 73,
-      "reason": "Candidate advantage 24 points"
-    },
-    {
       "at": "2026-11-27T08:52:14.117Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1693,6 +1683,14 @@
       "notionalGbp": 0,
       "currentScore": 27,
       "candidateScore": 42,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-14T07:53:37.633Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 25,
+      "candidateScore": 59,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
