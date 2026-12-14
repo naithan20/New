@@ -14,16 +14,6 @@
   "tradeCount": 284,
   "journal": [
     {
-      "at": "2026-11-27T18:51:59.791Z",
-      "action": "ROTATE",
-      "from": "Snowball",
-      "to": "enu",
-      "notionalGbp": 0,
-      "currentScore": 44,
-      "candidateScore": 63,
-      "reason": "Risk exit triggered at -27.9% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-11-27T19:02:02.050Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1687,6 +1677,14 @@
     },
     {
       "at": "2026-12-14T08:13:41.364Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 27,
+      "candidateScore": 49,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-14T08:23:43.173Z",
       "action": "HOLD",
       "notionalGbp": 0,
       "currentScore": 27,
