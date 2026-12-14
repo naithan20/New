@@ -6,21 +6,13 @@
   "currentSymbol": "CBUCKS",
   "entryPriceUsd": 0.00252,
   "entryNotionalGbp": 8.802268480908723e-166,
-  "peakNotionalGbp": 8.802268480908723e-166,
+  "peakNotionalGbp": 9.343677851758268e-166,
   "realisedNotionalGbp": 8.936313178587536e-166,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 3,
-  "tradeDate": "2026-12-13",
+  "tradesToday": 0,
+  "tradeDate": "2026-12-14",
   "tradeCount": 284,
   "journal": [
-    {
-      "at": "2026-11-27T08:32:10.324Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 44,
-      "candidateScore": 58,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-11-27T08:42:12.207Z",
       "action": "ROTATE",
@@ -1694,6 +1686,14 @@
       "currentScore": 30,
       "candidateScore": 40,
       "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-14T07:43:35.655Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 27,
+      "candidateScore": 42,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
