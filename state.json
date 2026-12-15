@@ -6,21 +6,13 @@
   "currentSymbol": "TWENIGHT",
   "entryPriceUsd": 0.0001417,
   "entryNotionalGbp": 9.278974367144406e-166,
-  "peakNotionalGbp": 9.278974367144406e-166,
+  "peakNotionalGbp": 1.1741143994558872e-165,
   "realisedNotionalGbp": 9.42027854532427e-166,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
-  "tradeDate": "2026-12-14",
+  "tradesToday": 0,
+  "tradeDate": "2026-12-15",
   "tradeCount": 285,
   "journal": [
-    {
-      "at": "2026-11-27T19:12:03.911Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 40,
-      "candidateScore": 58,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-27T19:22:05.850Z",
       "action": "HOLD",
@@ -1692,6 +1684,14 @@
       "currentScore": 33,
       "candidateScore": 76,
       "reason": "Candidate advantage 43 points"
+    },
+    {
+      "at": "2026-12-15T04:57:24.201Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 76,
+      "candidateScore": 49,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
