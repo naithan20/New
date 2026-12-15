@@ -6,21 +6,13 @@
   "currentSymbol": "BI",
   "entryPriceUsd": 0.0001024,
   "entryNotionalGbp": 6.249787587159682e-166,
-  "peakNotionalGbp": 6.249787587159682e-166,
+  "peakNotionalGbp": 6.591572845832477e-166,
   "realisedNotionalGbp": 6.344962017420997e-166,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-15",
   "tradeCount": 286,
   "journal": [
-    {
-      "at": "2026-11-28T01:54:04.377Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 26,
-      "candidateScore": 59,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-11-28T02:04:06.640Z",
       "action": "HOLD",
@@ -1694,6 +1686,14 @@
       "currentScore": 48,
       "candidateScore": 49,
       "reason": "Risk exit triggered at -30.6% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-15T05:37:33.648Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 50,
+      "candidateScore": 50,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
