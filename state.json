@@ -14,14 +14,6 @@
   "tradeCount": 286,
   "journal": [
     {
-      "at": "2026-11-28T02:04:06.640Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 36,
-      "candidateScore": 55,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-11-28T02:14:08.633Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1693,6 +1685,14 @@
       "notionalGbp": 0,
       "currentScore": 50,
       "candidateScore": 50,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-15T05:47:35.865Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 51,
+      "candidateScore": 54,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
