@@ -14,16 +14,6 @@
   "tradeCount": 289,
   "journal": [
     {
-      "at": "2026-11-29T00:39:33.157Z",
-      "action": "ROTATE",
-      "from": "BRUH",
-      "to": "BITGOIN",
-      "notionalGbp": 0,
-      "currentScore": 44,
-      "candidateScore": 70,
-      "reason": "Candidate advantage 26 points"
-    },
-    {
       "at": "2026-11-29T00:49:35.043Z",
       "action": "ROTATE",
       "from": "BITGOIN",
@@ -1692,6 +1682,14 @@
       "action": "HOLD",
       "notionalGbp": 0,
       "currentScore": 88,
+      "candidateScore": 40,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-16T22:29:53.642Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 77,
       "candidateScore": 40,
       "reason": "Daily trade cap reached"
     }
