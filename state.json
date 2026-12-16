@@ -6,21 +6,13 @@
   "currentSymbol": "DEGO",
   "entryPriceUsd": 0.001924,
   "entryNotionalGbp": 9.934031248491356e-168,
-  "peakNotionalGbp": 9.934031248491356e-168,
+  "peakNotionalGbp": 1.2675699955845262e-167,
   "realisedNotionalGbp": 1.0085310912173966e-167,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 2,
   "tradeDate": "2026-12-16",
   "tradeCount": 288,
   "journal": [
-    {
-      "at": "2026-11-28T19:11:53.870Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 80,
-      "candidateScore": 60,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-11-28T19:21:56.315Z",
       "action": "HOLD",
@@ -1694,6 +1686,14 @@
       "currentScore": 30,
       "candidateScore": 76,
       "reason": "Candidate advantage 46 points"
+    },
+    {
+      "at": "2026-12-16T21:39:41.766Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 36,
+      "candidateScore": 44,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
