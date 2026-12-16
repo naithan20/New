@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-  "currentSymbol": "Jesus",
-  "entryPriceUsd": 0.0001707,
-  "entryNotionalGbp": 7.94084171573187e-168,
-  "peakNotionalGbp": 1.0783169945557396e-167,
-  "realisedNotionalGbp": 8.061768239321696e-168,
+  "currentToken": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
+  "currentSymbol": "DEGO",
+  "entryPriceUsd": 0.001924,
+  "entryNotionalGbp": 9.934031248491356e-168,
+  "peakNotionalGbp": 9.934031248491356e-168,
+  "realisedNotionalGbp": 1.0085310912173966e-167,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-12-16",
-  "tradeCount": 287,
+  "tradeCount": 288,
   "journal": [
-    {
-      "at": "2026-11-28T19:01:51.537Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 71,
-      "candidateScore": 62,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-11-28T19:11:53.870Z",
       "action": "HOLD",
@@ -1692,6 +1684,16 @@
       "currentScore": 29,
       "candidateScore": 52,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-16T13:07:48.456Z",
+      "action": "ROTATE",
+      "from": "Jesus",
+      "to": "DEGO",
+      "notionalGbp": 0,
+      "currentScore": 30,
+      "candidateScore": 76,
+      "reason": "Candidate advantage 46 points"
     }
   ]
 }
