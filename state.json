@@ -14,16 +14,6 @@
   "tradeCount": 287,
   "journal": [
     {
-      "at": "2026-11-28T18:51:48.730Z",
-      "action": "ROTATE",
-      "from": "BITCOINU",
-      "to": "STEADY",
-      "notionalGbp": 0,
-      "currentScore": 42,
-      "candidateScore": 67,
-      "reason": "Risk exit triggered at -48.1% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-11-28T19:01:51.537Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1693,6 +1683,14 @@
       "notionalGbp": 0,
       "currentScore": 28,
       "candidateScore": 40,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-16T12:57:45.659Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 29,
+      "candidateScore": 52,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
