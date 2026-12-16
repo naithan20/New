@@ -6,21 +6,13 @@
   "currentSymbol": "BROKBTC",
   "entryPriceUsd": 0.0005165,
   "entryNotionalGbp": 1.2303290472751479e-167,
-  "peakNotionalGbp": 1.2303290472751479e-167,
+  "peakNotionalGbp": 2.8703707685702863e-167,
   "realisedNotionalGbp": 1.2490650226143632e-167,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 3,
   "tradeDate": "2026-12-16",
   "tradeCount": 289,
   "journal": [
-    {
-      "at": "2026-11-29T00:29:31.127Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 46,
-      "candidateScore": 57,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-11-29T00:39:33.157Z",
       "action": "ROTATE",
@@ -1693,6 +1685,14 @@
       "notionalGbp": 0,
       "currentScore": 70,
       "candidateScore": 42,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-16T22:19:51.234Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 88,
+      "candidateScore": 40,
       "reason": "Daily trade cap reached"
     }
   ]
