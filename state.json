@@ -6,21 +6,13 @@
   "currentSymbol": "ASSTRA",
   "entryPriceUsd": 0.0006144,
   "entryNotionalGbp": 1.5366669319042465e-167,
-  "peakNotionalGbp": 1.5366669319042465e-167,
+  "peakNotionalGbp": 1.8608076128527985e-167,
   "realisedNotionalGbp": 1.5600679511718238e-167,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-17",
   "tradeCount": 290,
   "journal": [
-    {
-      "at": "2026-11-29T00:59:37.240Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 57,
-      "candidateScore": 44,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-11-29T01:09:39.522Z",
       "action": "HOLD",
@@ -1692,6 +1684,14 @@
       "currentScore": 64,
       "candidateScore": 90,
       "reason": "Risk exit triggered at 28.7% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-17T02:26:08.642Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 90,
+      "candidateScore": 55,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
