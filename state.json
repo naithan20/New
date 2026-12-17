@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-  "currentSymbol": "ASSTRA",
-  "entryPriceUsd": 0.0006144,
-  "entryNotionalGbp": 1.5366669319042465e-167,
-  "peakNotionalGbp": 1.98261047675862e-167,
-  "realisedNotionalGbp": 1.5600679511718238e-167,
+  "currentToken": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+  "currentSymbol": "ZOGE",
+  "entryPriceUsd": 0.001205,
+  "entryNotionalGbp": 4.185912048603069e-168,
+  "peakNotionalGbp": 4.185912048603069e-168,
+  "realisedNotionalGbp": 4.249656902135095e-168,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-12-17",
-  "tradeCount": 290,
+  "tradeCount": 291,
   "journal": [
-    {
-      "at": "2026-11-29T18:02:32.878Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 58,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-11-29T18:12:35.318Z",
       "action": "HOLD",
@@ -1690,6 +1682,16 @@
       "currentScore": 57,
       "candidateScore": 48,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-17T16:28:11.882Z",
+      "action": "ROTATE",
+      "from": "ASSTRA",
+      "to": "ZOGE",
+      "notionalGbp": 0,
+      "currentScore": 57,
+      "candidateScore": 43,
+      "reason": "Risk exit triggered at -71.9% P/L; best eligible destination selected"
     }
   ]
 }
