@@ -14,14 +14,6 @@
   "tradeCount": 294,
   "journal": [
     {
-      "at": "2026-12-01T10:54:50.313Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 55,
-      "candidateScore": 57,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-12-01T11:04:52.249Z",
       "action": "ROTATE",
       "from": "MUUNGKEY",
@@ -1691,6 +1683,14 @@
       "notionalGbp": 0,
       "currentScore": 38,
       "candidateScore": 46,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-18T08:53:16.112Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 37,
+      "candidateScore": 27,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
