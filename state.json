@@ -14,16 +14,6 @@
   "tradeCount": 294,
   "journal": [
     {
-      "at": "2026-12-01T10:44:47.906Z",
-      "action": "ROTATE",
-      "from": "MoonBoy",
-      "to": "MUUNGKEY",
-      "notionalGbp": 0,
-      "currentScore": 37,
-      "candidateScore": 76,
-      "reason": "Candidate advantage 39 points"
-    },
-    {
       "at": "2026-12-01T10:54:50.313Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1693,6 +1683,14 @@
       "notionalGbp": 0,
       "currentScore": 37,
       "candidateScore": 48,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-18T08:43:13.718Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 38,
+      "candidateScore": 46,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
