@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
-  "currentSymbol": "ROBMAS",
-  "entryPriceUsd": 0.00003675,
-  "entryNotionalGbp": 4.314274348219696e-168,
-  "peakNotionalGbp": 7.799738440699772e-168,
-  "realisedNotionalGbp": 4.379973957583448e-168,
+  "currentToken": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+  "currentSymbol": "ZOGE",
+  "entryPriceUsd": 0.001382,
+  "entryNotionalGbp": 5.786108705814255e-168,
+  "peakNotionalGbp": 5.786108705814255e-168,
+  "realisedNotionalGbp": 5.87422203635965e-168,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-12-18",
-  "tradeCount": 293,
+  "tradeCount": 294,
   "journal": [
-    {
-      "at": "2026-11-30T21:26:25.299Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 32,
-      "candidateScore": 50,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-11-30T21:36:27.647Z",
       "action": "HOLD",
@@ -1692,6 +1684,16 @@
       "currentScore": 72,
       "candidateScore": 55,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-18T02:16:22.933Z",
+      "action": "ROTATE",
+      "from": "ROBMAS",
+      "to": "ZOGE",
+      "notionalGbp": 0,
+      "currentScore": 59,
+      "candidateScore": 48,
+      "reason": "Risk exit triggered at 38.2% P/L; best eligible destination selected"
     }
   ]
 }
