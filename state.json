@@ -6,23 +6,13 @@
   "currentSymbol": "three",
   "entryPriceUsd": 0.0004938,
   "entryNotionalGbp": 1.3105141009090567e-169,
-  "peakNotionalGbp": 1.3105141009090567e-169,
+  "peakNotionalGbp": 1.347403825499247e-169,
   "realisedNotionalGbp": 1.3304711684355906e-169,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 3,
   "tradeDate": "2026-12-19",
   "tradeCount": 298,
   "journal": [
-    {
-      "at": "2026-12-04T07:49:03.597Z",
-      "action": "ROTATE",
-      "from": "QI",
-      "to": "Emmy",
-      "notionalGbp": 0,
-      "currentScore": 18,
-      "candidateScore": 55,
-      "reason": "Risk exit triggered at -43.5% P/L; best eligible destination selected"
-    },
     {
       "at": "2026-12-04T07:59:07.260Z",
       "action": "ROTATE",
@@ -1688,6 +1678,14 @@
       "currentScore": 49,
       "candidateScore": 54,
       "reason": "Risk exit triggered at -39.6% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-19T05:07:21.014Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 52,
+      "candidateScore": 43,
+      "reason": "Daily trade cap reached"
     }
   ]
 }
