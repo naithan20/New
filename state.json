@@ -6,21 +6,13 @@
   "currentSymbol": "three",
   "entryPriceUsd": 0.000339,
   "entryNotionalGbp": 2.2877389254693118e-169,
-  "peakNotionalGbp": 2.2877389254693118e-169,
+  "peakNotionalGbp": 2.2958371163559286e-169,
   "realisedNotionalGbp": 2.322577589308946e-169,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-19",
   "tradeCount": 296,
   "journal": [
-    {
-      "at": "2026-12-03T11:52:56.359Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 36,
-      "candidateScore": 47,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-03T12:02:58.370Z",
       "action": "HOLD",
@@ -1686,6 +1678,14 @@
       "currentScore": 0,
       "candidateScore": 56,
       "reason": "Risk exit triggered at -94.5% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-19T00:16:07.566Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 50,
+      "candidateScore": 61,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
