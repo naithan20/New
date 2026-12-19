@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-  "currentSymbol": "three",
-  "entryPriceUsd": 0.000339,
-  "entryNotionalGbp": 2.2877389254693118e-169,
-  "peakNotionalGbp": 2.2958371163559286e-169,
-  "realisedNotionalGbp": 2.322577589308946e-169,
+  "currentToken": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
+  "currentSymbol": "CLANKER",
+  "entryPriceUsd": 0.0002353,
+  "entryNotionalGbp": 2.2366451446782272e-169,
+  "peakNotionalGbp": 2.2366451446782272e-169,
+  "realisedNotionalGbp": 2.270705730637794e-169,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-12-19",
-  "tradeCount": 296,
+  "tradeCount": 297,
   "journal": [
-    {
-      "at": "2026-12-03T12:02:58.370Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 41,
-      "candidateScore": 54,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-03T12:13:00.798Z",
       "action": "ROTATE",
@@ -1686,6 +1678,16 @@
       "currentScore": 50,
       "candidateScore": 61,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-19T00:26:09.514Z",
+      "action": "ROTATE",
+      "from": "three",
+      "to": "CLANKER",
+      "notionalGbp": 0,
+      "currentScore": 49,
+      "candidateScore": 69,
+      "reason": "Candidate advantage 20 points"
     }
   ]
 }
