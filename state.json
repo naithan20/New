@@ -14,16 +14,6 @@
   "tradeCount": 298,
   "journal": [
     {
-      "at": "2026-12-04T16:54:06.076Z",
-      "action": "ROTATE",
-      "from": "CBUCKS",
-      "to": "BRUH",
-      "notionalGbp": 0,
-      "currentScore": 33,
-      "candidateScore": 41,
-      "reason": "Risk exit triggered at -12.4% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-12-04T17:04:08.848Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1683,6 +1673,14 @@
       "notionalGbp": 0,
       "currentScore": 78,
       "candidateScore": 54,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-19T10:49:53.474Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 71,
+      "candidateScore": 70,
       "reason": "Daily trade cap reached"
     }
   ]
