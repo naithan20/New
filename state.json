@@ -14,16 +14,6 @@
   "tradeCount": 301,
   "journal": [
     {
-      "at": "2026-12-06T17:19:59.127Z",
-      "action": "ROTATE",
-      "from": "XMAS",
-      "to": "QROLL",
-      "notionalGbp": 0,
-      "currentScore": 27,
-      "candidateScore": 66,
-      "reason": "Candidate advantage 39 points"
-    },
-    {
       "at": "2026-12-06T17:30:01.906Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1679,6 +1669,14 @@
       "notionalGbp": 0,
       "currentScore": 37,
       "candidateScore": 46,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-20T14:53:24.206Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 32,
+      "candidateScore": 52,
       "reason": "Daily trade cap reached"
     }
   ]
