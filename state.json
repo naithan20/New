@@ -6,21 +6,13 @@
   "currentSymbol": "DECLAUDE",
   "entryPriceUsd": 0.0003831,
   "entryNotionalGbp": 2.2620637464816102e-169,
-  "peakNotionalGbp": 2.2620637464816102e-169,
+  "peakNotionalGbp": 2.3559473632110738e-169,
   "realisedNotionalGbp": 2.2965114177478278e-169,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-20",
   "tradeCount": 299,
   "journal": [
-    {
-      "at": "2026-12-05T23:10:52.997Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 39,
-      "candidateScore": 59,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-12-05T23:20:55.323Z",
       "action": "HOLD",
@@ -1678,6 +1670,14 @@
       "currentScore": 52,
       "candidateScore": 68,
       "reason": "Risk exit triggered at 77.9% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-20T01:59:36.580Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 59,
+      "candidateScore": 45,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
