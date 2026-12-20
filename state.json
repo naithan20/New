@@ -6,21 +6,13 @@
   "currentSymbol": "JIMMY",
   "entryPriceUsd": 0.0002224,
   "entryNotionalGbp": 1.8383782177400824e-169,
-  "peakNotionalGbp": 1.8383782177400824e-169,
+  "peakNotionalGbp": 1.8606966583331497e-169,
   "realisedNotionalGbp": 1.866373825116835e-169,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 2,
   "tradeDate": "2026-12-20",
   "tradeCount": 300,
   "journal": [
-    {
-      "at": "2026-12-05T23:40:59.540Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 27,
-      "candidateScore": 39,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-12-05T23:51:01.732Z",
       "action": "HOLD",
@@ -1679,6 +1671,14 @@
       "notionalGbp": 0,
       "currentScore": 43,
       "candidateScore": 59,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-20T02:29:42.118Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 44,
+      "candidateScore": 55,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
