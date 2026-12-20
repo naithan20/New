@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-  "currentSymbol": "three",
-  "entryPriceUsd": 0.0004938,
-  "entryNotionalGbp": 1.3105141009090567e-169,
-  "peakNotionalGbp": 3.1051063144260766e-169,
-  "realisedNotionalGbp": 1.3304711684355906e-169,
+  "currentToken": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
+  "currentSymbol": "DECLAUDE",
+  "entryPriceUsd": 0.0003831,
+  "entryNotionalGbp": 2.2620637464816102e-169,
+  "peakNotionalGbp": 2.2620637464816102e-169,
+  "realisedNotionalGbp": 2.2965114177478278e-169,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 3,
-  "tradeDate": "2026-12-19",
-  "tradeCount": 298,
+  "tradesToday": 1,
+  "tradeDate": "2026-12-20",
+  "tradeCount": 299,
   "journal": [
-    {
-      "at": "2026-12-05T17:55:28.485Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 79,
-      "candidateScore": 39,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-12-05T23:10:52.997Z",
       "action": "HOLD",
@@ -1676,6 +1668,16 @@
       "currentScore": 53,
       "candidateScore": 62,
       "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-20T01:49:34.276Z",
+      "action": "ROTATE",
+      "from": "three",
+      "to": "DECLAUDE",
+      "notionalGbp": 0,
+      "currentScore": 52,
+      "candidateScore": 68,
+      "reason": "Risk exit triggered at 77.9% P/L; best eligible destination selected"
     }
   ]
 }
