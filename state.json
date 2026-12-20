@@ -14,16 +14,6 @@
   "tradeCount": 301,
   "journal": [
     {
-      "at": "2026-12-06T23:55:58.642Z",
-      "action": "ROTATE",
-      "from": "QROLL",
-      "to": "NYSE",
-      "notionalGbp": 0,
-      "currentScore": 55,
-      "candidateScore": 59,
-      "reason": "Risk exit triggered at 24.0% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-12-07T00:06:00.735Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1677,6 +1667,14 @@
       "notionalGbp": 0,
       "currentScore": 39,
       "candidateScore": 82,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-20T20:05:32.971Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 39,
+      "candidateScore": 60,
       "reason": "Daily trade cap reached"
     }
   ]
