@@ -14,16 +14,6 @@
   "tradeCount": 301,
   "journal": [
     {
-      "at": "2026-12-07T07:52:46.953Z",
-      "action": "ROTATE",
-      "from": "NYSE",
-      "to": "LAURA",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 66,
-      "reason": "Risk exit triggered at -98.7% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-12-07T08:02:49.746Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1675,6 +1665,14 @@
       "notionalGbp": 0,
       "currentScore": 36,
       "candidateScore": 45,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-20T23:35:07.595Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 36,
+      "candidateScore": 47,
       "reason": "Daily trade cap reached"
     }
   ]
