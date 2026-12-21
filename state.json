@@ -14,16 +14,6 @@
   "tradeCount": 301,
   "journal": [
     {
-      "at": "2026-12-07T22:05:52.228Z",
-      "action": "ROTATE",
-      "from": "Chadmas",
-      "to": "LAURA",
-      "notionalGbp": 0,
-      "currentScore": 22,
-      "candidateScore": 66,
-      "reason": "Candidate advantage 44 points"
-    },
-    {
       "at": "2026-12-07T22:15:54.688Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1671,6 +1661,14 @@
       "notionalGbp": 0,
       "currentScore": 35,
       "candidateScore": 60,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-21T05:50:41.776Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 35,
+      "candidateScore": 57,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
