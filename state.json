@@ -6,23 +6,13 @@
   "currentSymbol": "MISANTHROPIC",
   "entryPriceUsd": 0.00009167,
   "entryNotionalGbp": 2.679747604900598e-170,
-  "peakNotionalGbp": 2.679747604900598e-170,
+  "peakNotionalGbp": 5.057230671406168e-170,
   "realisedNotionalGbp": 2.7205559440615206e-170,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 2,
   "tradeDate": "2026-12-21",
   "tradeCount": 303,
   "journal": [
-    {
-      "at": "2026-12-08T20:17:17.660Z",
-      "action": "ROTATE",
-      "from": "Flokimas",
-      "to": "URANUS",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 51,
-      "reason": "Risk exit triggered at -99.8% P/L; best eligible destination selected"
-    },
     {
       "at": "2026-12-08T20:27:20.465Z",
       "action": "HOLD",
@@ -1672,6 +1662,14 @@
       "currentScore": 23,
       "candidateScore": 64,
       "reason": "Risk exit triggered at -79.6% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-21T22:41:15.066Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 87,
+      "candidateScore": 53,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
