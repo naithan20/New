@@ -14,16 +14,6 @@
   "tradeCount": 307,
   "journal": [
     {
-      "at": "2026-12-11T04:09:28.968Z",
-      "action": "ROTATE",
-      "from": "BITPE",
-      "to": "QLAUDIA",
-      "notionalGbp": 0,
-      "currentScore": 57,
-      "candidateScore": 75,
-      "reason": "Candidate advantage 18 points"
-    },
-    {
       "at": "2026-12-11T20:43:42.211Z",
       "action": "ROTATE",
       "from": "QLAUDIA",
@@ -1667,6 +1657,14 @@
       "notionalGbp": 0,
       "currentScore": 6,
       "candidateScore": 72,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-22T19:52:08.705Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 69,
       "reason": "Daily trade cap reached"
     }
   ]
