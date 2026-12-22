@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-  "currentSymbol": "BANTHROPIC",
-  "entryPriceUsd": 0.002166,
-  "entryNotionalGbp": 6.390010234215171e-171,
-  "peakNotionalGbp": 6.390010234215171e-171,
-  "realisedNotionalGbp": 6.487320034736214e-171,
+  "currentToken": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+  "currentSymbol": "Jesus",
+  "entryPriceUsd": 0.0001599,
+  "entryNotionalGbp": 5.1464202805750515e-171,
+  "peakNotionalGbp": 5.1464202805750515e-171,
+  "realisedNotionalGbp": 5.224792163020357e-171,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-12-22",
-  "tradeCount": 305,
+  "tradeCount": 306,
   "journal": [
-    {
-      "at": "2026-12-09T05:55:34.941Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 33,
-      "candidateScore": 55,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-09T06:05:37.354Z",
       "action": "ROTATE",
@@ -1674,6 +1666,16 @@
       "currentScore": 44,
       "candidateScore": 54,
       "reason": "Risk exit triggered at -20.0% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-22T04:00:53.324Z",
+      "action": "ROTATE",
+      "from": "BANTHROPIC",
+      "to": "Jesus",
+      "notionalGbp": 0,
+      "currentScore": 49,
+      "candidateScore": 42,
+      "reason": "Risk exit triggered at -17.0% P/L; best eligible destination selected"
     }
   ]
 }
