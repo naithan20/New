@@ -6,21 +6,13 @@
   "currentSymbol": "SPILLY",
   "entryPriceUsd": 0.001465,
   "entryNotionalGbp": 4.777719820877437e-171,
-  "peakNotionalGbp": 4.777719820877437e-171,
+  "peakNotionalGbp": 5.247338697468803e-171,
   "realisedNotionalGbp": 4.8504769755100885e-171,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 3,
   "tradeDate": "2026-12-22",
   "tradeCount": 307,
   "journal": [
-    {
-      "at": "2026-12-10T09:56:27.116Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 88,
-      "candidateScore": 64,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-10T10:06:29.756Z",
       "action": "HOLD",
@@ -1669,6 +1661,14 @@
       "notionalGbp": 0,
       "currentScore": 65,
       "candidateScore": 39,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-22T11:43:50.101Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 75,
+      "candidateScore": 41,
       "reason": "Daily trade cap reached"
     }
   ]
