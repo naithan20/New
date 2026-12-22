@@ -14,14 +14,6 @@
   "tradeCount": 306,
   "journal": [
     {
-      "at": "2026-12-09T06:15:40.082Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 44,
-      "candidateScore": 47,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-12-09T06:25:42.275Z",
       "action": "ROTATE",
       "from": "UEI",
@@ -1673,6 +1665,14 @@
       "notionalGbp": 0,
       "currentScore": 40,
       "candidateScore": 52,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-22T04:20:58.639Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 41,
+      "candidateScore": 50,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
