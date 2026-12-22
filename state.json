@@ -14,16 +14,6 @@
   "tradeCount": 306,
   "journal": [
     {
-      "at": "2026-12-09T06:05:37.354Z",
-      "action": "ROTATE",
-      "from": "URANUS",
-      "to": "UEI",
-      "notionalGbp": 0,
-      "currentScore": 30,
-      "candidateScore": 70,
-      "reason": "Candidate advantage 40 points"
-    },
-    {
       "at": "2026-12-09T06:15:40.082Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1676,6 +1666,14 @@
       "currentScore": 49,
       "candidateScore": 42,
       "reason": "Risk exit triggered at -17.0% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-22T04:10:56.209Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 40,
+      "candidateScore": 52,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
