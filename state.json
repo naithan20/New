@@ -14,14 +14,6 @@
   "tradeCount": 309,
   "journal": [
     {
-      "at": "2026-12-13T03:06:26.654Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 27,
-      "candidateScore": 46,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-12-13T03:16:28.473Z",
       "action": "ROTATE",
       "from": "CBUCKS",
@@ -1668,6 +1660,14 @@
       "currentScore": 32,
       "candidateScore": 80,
       "reason": "Candidate advantage 48 points"
+    },
+    {
+      "at": "2026-12-23T15:52:47.543Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 84,
+      "candidateScore": 60,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
