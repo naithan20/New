@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
-  "currentSymbol": "SPILLY",
-  "entryPriceUsd": 0.001465,
-  "entryNotionalGbp": 4.777719820877437e-171,
-  "peakNotionalGbp": 5.247338697468803e-171,
-  "realisedNotionalGbp": 4.8504769755100885e-171,
+  "currentToken": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
+  "currentSymbol": "SYRUP",
+  "entryPriceUsd": 0.0001366,
+  "entryNotionalGbp": 4.945548806995563e-174,
+  "peakNotionalGbp": 4.945548806995563e-174,
+  "realisedNotionalGbp": 5.020861732990419e-174,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 3,
-  "tradeDate": "2026-12-22",
-  "tradeCount": 307,
+  "tradesToday": 1,
+  "tradeDate": "2026-12-23",
+  "tradeCount": 308,
   "journal": [
-    {
-      "at": "2026-12-11T20:53:45.517Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 32,
-      "candidateScore": 63,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-12-11T21:03:47.822Z",
       "action": "HOLD",
@@ -1664,6 +1656,16 @@
       "currentScore": 0,
       "candidateScore": 56,
       "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-23T00:22:53.227Z",
+      "action": "ROTATE",
+      "from": "SPILLY",
+      "to": "SYRUP",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 58,
+      "reason": "Risk exit triggered at -99.9% P/L; best eligible destination selected"
     }
   ]
 }
