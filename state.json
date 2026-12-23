@@ -14,16 +14,6 @@
   "tradeCount": 309,
   "journal": [
     {
-      "at": "2026-12-13T03:16:28.473Z",
-      "action": "ROTATE",
-      "from": "CBUCKS",
-      "to": "JEWDOLPH",
-      "notionalGbp": 0,
-      "currentScore": 35,
-      "candidateScore": 66,
-      "reason": "Candidate advantage 31 points"
-    },
-    {
       "at": "2026-12-13T03:26:30.299Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1667,6 +1657,14 @@
       "notionalGbp": 0,
       "currentScore": 84,
       "candidateScore": 60,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-23T16:02:49.891Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 66,
+      "candidateScore": 67,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
