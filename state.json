@@ -6,23 +6,13 @@
   "currentSymbol": "NOCLAUDE",
   "entryPriceUsd": 0.0002874,
   "entryNotionalGbp": 5.051206691978282e-174,
-  "peakNotionalGbp": 5.699743668088229e-174,
+  "peakNotionalGbp": 6.223494396762386e-174,
   "realisedNotionalGbp": 5.128128621297748e-174,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 2,
   "tradeDate": "2026-12-23",
   "tradeCount": 309,
   "journal": [
-    {
-      "at": "2026-12-13T03:36:32.455Z",
-      "action": "ROTATE",
-      "from": "JEWDOLPH",
-      "to": "CHEWNALD",
-      "notionalGbp": 0,
-      "currentScore": 60,
-      "candidateScore": 94,
-      "reason": "Candidate advantage 34 points"
-    },
     {
       "at": "2026-12-13T17:26:10.977Z",
       "action": "ROTATE",
@@ -1665,6 +1655,14 @@
       "notionalGbp": 0,
       "currentScore": 83,
       "candidateScore": 61,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-23T16:22:54.397Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 83,
+      "candidateScore": 53,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
