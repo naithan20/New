@@ -6,21 +6,13 @@
   "currentSymbol": "SYRUP",
   "entryPriceUsd": 0.0001366,
   "entryNotionalGbp": 4.945548806995563e-174,
-  "peakNotionalGbp": 5.60809304687857e-174,
+  "peakNotionalGbp": 5.75653192029498e-174,
   "realisedNotionalGbp": 5.020861732990419e-174,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-23",
   "tradeCount": 308,
   "journal": [
-    {
-      "at": "2026-12-11T21:33:55.510Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 45,
-      "candidateScore": 62,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-12-12T10:58:57.955Z",
       "action": "HOLD",
@@ -1665,6 +1657,14 @@
       "notionalGbp": 0,
       "currentScore": 49,
       "candidateScore": 55,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-23T01:03:03.904Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 57,
+      "candidateScore": 67,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
