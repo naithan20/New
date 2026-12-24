@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4",
-  "currentSymbol": "Parker",
-  "entryPriceUsd": 0.00002686,
-  "entryNotionalGbp": 2.280337758488424e-174,
-  "peakNotionalGbp": 2.280337758488424e-174,
-  "realisedNotionalGbp": 2.3150637142014457e-174,
+  "currentToken": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
+  "currentSymbol": "GRINCH",
+  "entryPriceUsd": 0.0001565,
+  "entryNotionalGbp": 1.2899039981043518e-174,
+  "peakNotionalGbp": 1.2899039981043518e-174,
+  "realisedNotionalGbp": 1.3095472061973115e-174,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-12-24",
-  "tradeCount": 311,
+  "tradeCount": 312,
   "journal": [
-    {
-      "at": "2026-12-14T08:03:39.547Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 23,
-      "candidateScore": 43,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-14T08:13:41.364Z",
       "action": "HOLD",
@@ -1666,6 +1658,16 @@
       "currentScore": 34,
       "candidateScore": 40,
       "reason": "Risk exit triggered at -38.2% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-24T02:36:53.177Z",
+      "action": "ROTATE",
+      "from": "Parker",
+      "to": "GRINCH",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 41,
+      "reason": "Risk exit triggered at -41.7% P/L; best eligible destination selected"
     }
   ]
 }
