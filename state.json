@@ -2,27 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
-  "currentSymbol": "GRINCH",
-  "entryPriceUsd": 0.0001565,
-  "entryNotionalGbp": 1.2899039981043518e-174,
-  "peakNotionalGbp": 1.2899039981043518e-174,
-  "realisedNotionalGbp": 1.3095472061973115e-174,
+  "currentToken": "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump",
+  "currentSymbol": "20267",
+  "entryPriceUsd": 0.000296,
+  "entryNotionalGbp": 1.0451800116772899e-174,
+  "peakNotionalGbp": 1.0451800116772899e-174,
+  "realisedNotionalGbp": 1.0610964585556242e-174,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 2,
+  "tradesToday": 3,
   "tradeDate": "2026-12-24",
-  "tradeCount": 312,
+  "tradeCount": 313,
   "journal": [
-    {
-      "at": "2026-12-14T08:33:45.175Z",
-      "action": "ROTATE",
-      "from": "CBUCKS",
-      "to": "TWENIGHT",
-      "notionalGbp": 0,
-      "currentScore": 33,
-      "candidateScore": 76,
-      "reason": "Candidate advantage 43 points"
-    },
     {
       "at": "2026-12-15T04:57:24.201Z",
       "action": "HOLD",
@@ -1668,6 +1658,16 @@
       "currentScore": 23,
       "candidateScore": 38,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-24T03:06:58.918Z",
+      "action": "ROTATE",
+      "from": "GRINCH",
+      "to": "20267",
+      "notionalGbp": 0,
+      "currentScore": 36,
+      "candidateScore": 53,
+      "reason": "Risk exit triggered at -16.5% P/L; best eligible destination selected"
     }
   ]
 }
