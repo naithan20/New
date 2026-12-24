@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
-  "currentSymbol": "GRINCH",
-  "entryPriceUsd": 0.000267,
-  "entryNotionalGbp": 3.8009390505787048e-174,
-  "peakNotionalGbp": 3.8009390505787048e-174,
-  "realisedNotionalGbp": 3.858821371145893e-174,
+  "currentToken": "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4",
+  "currentSymbol": "Parker",
+  "entryPriceUsd": 0.00002686,
+  "entryNotionalGbp": 2.280337758488424e-174,
+  "peakNotionalGbp": 2.280337758488424e-174,
+  "realisedNotionalGbp": 2.3150637142014457e-174,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 3,
-  "tradeDate": "2026-12-23",
-  "tradeCount": 310,
+  "tradesToday": 1,
+  "tradeDate": "2026-12-24",
+  "tradeCount": 311,
   "journal": [
-    {
-      "at": "2026-12-14T07:53:37.633Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 25,
-      "candidateScore": 59,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-14T08:03:39.547Z",
       "action": "HOLD",
@@ -1664,6 +1656,16 @@
       "currentScore": 48,
       "candidateScore": 53,
       "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-24T02:26:51.010Z",
+      "action": "ROTATE",
+      "from": "GRINCH",
+      "to": "Parker",
+      "notionalGbp": 0,
+      "currentScore": 34,
+      "candidateScore": 40,
+      "reason": "Risk exit triggered at -38.2% P/L; best eligible destination selected"
     }
   ]
 }
