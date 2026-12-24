@@ -14,16 +14,6 @@
   "tradeCount": 313,
   "journal": [
     {
-      "at": "2026-12-16T13:07:48.456Z",
-      "action": "ROTATE",
-      "from": "Jesus",
-      "to": "DEGO",
-      "notionalGbp": 0,
-      "currentScore": 30,
-      "candidateScore": 76,
-      "reason": "Candidate advantage 46 points"
-    },
-    {
       "at": "2026-12-16T21:39:41.766Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1663,6 +1653,14 @@
       "notionalGbp": 0,
       "currentScore": 24,
       "candidateScore": 60,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-24T23:25:48.269Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 44,
+      "candidateScore": 54,
       "reason": "Daily trade cap reached"
     }
   ]
