@@ -14,16 +14,6 @@
   "tradeCount": 316,
   "journal": [
     {
-      "at": "2026-12-17T16:28:11.882Z",
-      "action": "ROTATE",
-      "from": "ASSTRA",
-      "to": "ZOGE",
-      "notionalGbp": 0,
-      "currentScore": 57,
-      "candidateScore": 43,
-      "reason": "Risk exit triggered at -71.9% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-12-17T16:38:14.563Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1663,6 +1653,14 @@
       "notionalGbp": 0,
       "currentScore": 42,
       "candidateScore": 68,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-25T18:29:29.334Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 57,
+      "candidateScore": 70,
       "reason": "Daily trade cap reached"
     }
   ]
