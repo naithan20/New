@@ -6,21 +6,13 @@
   "currentSymbol": "CATMAS",
   "entryPriceUsd": 0.0003637,
   "entryNotionalGbp": 3.9318398026125465e-175,
-  "peakNotionalGbp": 3.9318398026125465e-175,
+  "peakNotionalGbp": 7.085311538719447e-175,
   "realisedNotionalGbp": 3.9917155356472556e-175,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 3,
   "tradeDate": "2026-12-25",
   "tradeCount": 316,
   "journal": [
-    {
-      "at": "2026-12-17T09:58:02.264Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 65,
-      "candidateScore": 59,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-17T10:08:04.597Z",
       "action": "HOLD",
@@ -1664,6 +1656,14 @@
       "currentScore": 44,
       "candidateScore": 80,
       "reason": "Risk exit triggered at -45.6% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-25T17:49:21.883Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 83,
+      "candidateScore": 56,
+      "reason": "Daily trade cap reached"
     }
   ]
 }
