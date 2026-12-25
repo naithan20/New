@@ -6,23 +6,13 @@
   "currentSymbol": "three",
   "entryPriceUsd": 0.0008225,
   "entryNotionalGbp": 8.879874802507836e-175,
-  "peakNotionalGbp": 8.879874802507836e-175,
+  "peakNotionalGbp": 9.137903991298033e-175,
   "realisedNotionalGbp": 9.015101322342981e-175,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2026-12-25",
   "tradeCount": 314,
   "journal": [
-    {
-      "at": "2026-12-17T02:16:05.698Z",
-      "action": "ROTATE",
-      "from": "BROKBTC",
-      "to": "ASSTRA",
-      "notionalGbp": 0,
-      "currentScore": 64,
-      "candidateScore": 90,
-      "reason": "Risk exit triggered at 28.7% P/L; best eligible destination selected"
-    },
     {
       "at": "2026-12-17T02:26:08.642Z",
       "action": "HOLD",
@@ -1661,6 +1651,14 @@
       "notionalGbp": 0,
       "currentScore": 41,
       "candidateScore": 43,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-25T03:49:48.898Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 47,
+      "candidateScore": 48,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
