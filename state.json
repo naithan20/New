@@ -14,14 +14,6 @@
   "tradeCount": 314,
   "journal": [
     {
-      "at": "2026-12-16T22:29:53.642Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 77,
-      "candidateScore": 40,
-      "reason": "Daily trade cap reached"
-    },
-    {
       "at": "2026-12-17T02:16:05.698Z",
       "action": "ROTATE",
       "from": "BROKBTC",
@@ -1661,6 +1653,14 @@
       "notionalGbp": 0,
       "currentScore": 41,
       "candidateScore": 39,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-25T03:39:46.565Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 41,
+      "candidateScore": 43,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
