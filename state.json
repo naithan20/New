@@ -14,16 +14,6 @@
   "tradeCount": 319,
   "journal": [
     {
-      "at": "2026-12-18T02:16:22.933Z",
-      "action": "ROTATE",
-      "from": "ROBMAS",
-      "to": "ZOGE",
-      "notionalGbp": 0,
-      "currentScore": 59,
-      "candidateScore": 48,
-      "reason": "Risk exit triggered at 38.2% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-12-18T08:03:03.649Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1663,6 +1653,14 @@
       "notionalGbp": 0,
       "currentScore": 0,
       "candidateScore": 56,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-26T10:25:05.022Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 45,
       "reason": "Daily trade cap reached"
     }
   ]
