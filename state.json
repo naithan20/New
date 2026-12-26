@@ -14,14 +14,6 @@
   "tradeCount": 319,
   "journal": [
     {
-      "at": "2026-12-18T02:06:21.067Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 72,
-      "candidateScore": 55,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-12-18T02:16:22.933Z",
       "action": "ROTATE",
       "from": "ROBMAS",
@@ -1663,6 +1655,14 @@
       "notionalGbp": 0,
       "currentScore": 0,
       "candidateScore": 43,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-26T10:15:03.257Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 56,
       "reason": "Daily trade cap reached"
     }
   ]
