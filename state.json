@@ -14,16 +14,6 @@
   "tradeCount": 319,
   "journal": [
     {
-      "at": "2026-12-18T01:46:17.676Z",
-      "action": "ROTATE",
-      "from": "ODALL",
-      "to": "ROBMAS",
-      "notionalGbp": 0,
-      "currentScore": 48,
-      "candidateScore": 71,
-      "reason": "Candidate advantage 23 points"
-    },
-    {
       "at": "2026-12-18T01:56:19.347Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1665,6 +1655,14 @@
       "notionalGbp": 0,
       "currentScore": 0,
       "candidateScore": 42,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-26T09:54:59.508Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 48,
       "reason": "Daily trade cap reached"
     }
   ]
