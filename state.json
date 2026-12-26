@@ -2,27 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-  "currentSymbol": "ZOGE",
-  "entryPriceUsd": 0.001837,
-  "entryNotionalGbp": 1.4390983992747787e-177,
-  "peakNotionalGbp": 1.4390983992747787e-177,
-  "realisedNotionalGbp": 1.4610136033246484e-177,
+  "currentToken": "GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump",
+  "currentSymbol": "MICHAEL",
+  "entryPriceUsd": 0.00009089,
+  "entryNotionalGbp": 1.4768167021991676e-177,
+  "peakNotionalGbp": 1.4768167021991676e-177,
+  "realisedNotionalGbp": 1.4993062966489012e-177,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 2,
+  "tradesToday": 3,
   "tradeDate": "2026-12-26",
-  "tradeCount": 318,
+  "tradeCount": 319,
   "journal": [
-    {
-      "at": "2026-12-17T21:38:27.420Z",
-      "action": "ROTATE",
-      "from": "ZOGE",
-      "to": "ODALL",
-      "notionalGbp": 0,
-      "currentScore": 38,
-      "candidateScore": 79,
-      "reason": "Candidate advantage 41 points"
-    },
     {
       "at": "2026-12-17T21:48:30.218Z",
       "action": "HOLD",
@@ -1666,6 +1656,16 @@
       "currentScore": 49,
       "candidateScore": 53,
       "reason": "Risk exit triggered at -21.3% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-26T03:14:40.147Z",
+      "action": "ROTATE",
+      "from": "ZOGE",
+      "to": "MICHAEL",
+      "notionalGbp": 0,
+      "currentScore": 50,
+      "candidateScore": 68,
+      "reason": "Candidate advantage 18 points"
     }
   ]
 }
