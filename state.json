@@ -14,14 +14,6 @@
   "tradeCount": 319,
   "journal": [
     {
-      "at": "2026-12-18T15:36:28.609Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 41,
-      "candidateScore": 63,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-12-18T15:46:30.903Z",
       "action": "ROTATE",
       "from": "ZOGE",
@@ -1661,6 +1653,14 @@
       "notionalGbp": 0,
       "currentScore": 0,
       "candidateScore": 46,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-26T21:17:48.050Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 57,
       "reason": "Daily trade cap reached"
     }
   ]
