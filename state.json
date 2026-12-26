@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
-  "currentSymbol": "CATMAS",
-  "entryPriceUsd": 0.0003637,
-  "entryNotionalGbp": 3.9318398026125465e-175,
-  "peakNotionalGbp": 7.085311538719447e-175,
-  "realisedNotionalGbp": 3.9917155356472556e-175,
+  "currentToken": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
+  "currentSymbol": "JellyStocks",
+  "entryPriceUsd": 0.0009162,
+  "entryNotionalGbp": 1.8848337593247438e-177,
+  "peakNotionalGbp": 1.8848337593247438e-177,
+  "realisedNotionalGbp": 1.913536811497202e-177,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 3,
-  "tradeDate": "2026-12-25",
-  "tradeCount": 316,
+  "tradesToday": 1,
+  "tradeDate": "2026-12-26",
+  "tradeCount": 317,
   "journal": [
-    {
-      "at": "2026-12-17T21:18:22.190Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 38,
-      "candidateScore": 52,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-17T21:28:24.870Z",
       "action": "HOLD",
@@ -1662,6 +1654,16 @@
       "currentScore": 0,
       "candidateScore": 70,
       "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-26T02:54:35.396Z",
+      "action": "ROTATE",
+      "from": "CATMAS",
+      "to": "JellyStocks",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 72,
+      "reason": "Risk exit triggered at -99.5% P/L; best eligible destination selected"
     }
   ]
 }
