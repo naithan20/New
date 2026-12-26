@@ -14,14 +14,6 @@
   "tradeCount": 319,
   "journal": [
     {
-      "at": "2026-12-18T01:36:15.944Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 41,
-      "candidateScore": 45,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-12-18T01:46:17.676Z",
       "action": "ROTATE",
       "from": "ODALL",
@@ -1665,6 +1657,14 @@
       "notionalGbp": 0,
       "currentScore": 36,
       "candidateScore": 54,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-26T09:44:57.394Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 42,
       "reason": "Daily trade cap reached"
     }
   ]
