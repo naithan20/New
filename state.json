@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
-  "currentSymbol": "JellyStocks",
-  "entryPriceUsd": 0.0009162,
-  "entryNotionalGbp": 1.8848337593247438e-177,
-  "peakNotionalGbp": 1.8848337593247438e-177,
-  "realisedNotionalGbp": 1.913536811497202e-177,
+  "currentToken": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+  "currentSymbol": "ZOGE",
+  "entryPriceUsd": 0.001837,
+  "entryNotionalGbp": 1.4390983992747787e-177,
+  "peakNotionalGbp": 1.4390983992747787e-177,
+  "realisedNotionalGbp": 1.4610136033246484e-177,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-12-26",
-  "tradeCount": 317,
+  "tradeCount": 318,
   "journal": [
-    {
-      "at": "2026-12-17T21:28:24.870Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 38,
-      "candidateScore": 49,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-17T21:38:27.420Z",
       "action": "ROTATE",
@@ -1664,6 +1656,16 @@
       "currentScore": 0,
       "candidateScore": 72,
       "reason": "Risk exit triggered at -99.5% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-26T03:04:37.906Z",
+      "action": "ROTATE",
+      "from": "JellyStocks",
+      "to": "ZOGE",
+      "notionalGbp": 0,
+      "currentScore": 49,
+      "candidateScore": 53,
+      "reason": "Risk exit triggered at -21.3% P/L; best eligible destination selected"
     }
   ]
 }
