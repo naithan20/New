@@ -6,21 +6,13 @@
   "currentSymbol": "ZOGE",
   "entryPriceUsd": 0.00204,
   "entryNotionalGbp": 1.8321114796679452e-178,
-  "peakNotionalGbp": 1.8321114796679452e-178,
+  "peakNotionalGbp": 1.8913856745983786e-178,
   "realisedNotionalGbp": 1.8600116544852237e-178,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 3,
   "tradeDate": "2026-12-27",
   "tradeCount": 322,
   "journal": [
-    {
-      "at": "2026-12-19T05:47:32.063Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 69,
-      "candidateScore": 54,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-12-19T10:39:51.578Z",
       "action": "HOLD",
@@ -1660,6 +1652,14 @@
       "currentScore": 22,
       "candidateScore": 50,
       "reason": "Risk exit triggered at 44.4% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-27T14:37:03.837Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 56,
+      "candidateScore": 44,
+      "reason": "Daily trade cap reached"
     }
   ]
 }
