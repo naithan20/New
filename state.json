@@ -14,16 +14,6 @@
   "tradeCount": 321,
   "journal": [
     {
-      "at": "2026-12-19T00:26:09.514Z",
-      "action": "ROTATE",
-      "from": "three",
-      "to": "CLANKER",
-      "notionalGbp": 0,
-      "currentScore": 49,
-      "candidateScore": 69,
-      "reason": "Candidate advantage 20 points"
-    },
-    {
       "at": "2026-12-19T04:57:17.954Z",
       "action": "ROTATE",
       "from": "CLANKER",
@@ -1660,6 +1650,14 @@
       "action": "HOLD",
       "notionalGbp": 0,
       "currentScore": 41,
+      "candidateScore": 42,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-27T07:13:06.137Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 46,
       "candidateScore": 42,
       "reason": "No candidate cleared the rotation threshold"
     }
