@@ -14,16 +14,6 @@
   "tradeCount": 321,
   "journal": [
     {
-      "at": "2026-12-19T00:06:05.441Z",
-      "action": "ROTATE",
-      "from": "Ah-Dai",
-      "to": "three",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 56,
-      "reason": "Risk exit triggered at -94.5% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-12-19T00:16:07.566Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1663,6 +1653,14 @@
       "notionalGbp": 0,
       "currentScore": 25,
       "candidateScore": 60,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-27T01:26:49.567Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 59,
+      "candidateScore": 48,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
