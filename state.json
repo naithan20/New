@@ -6,21 +6,13 @@
   "currentSymbol": "GOAT",
   "entryPriceUsd": 0.00003669,
   "entryNotionalGbp": 1.3079681651631727e-178,
-  "peakNotionalGbp": 1.388891788355334e-178,
+  "peakNotionalGbp": 1.9243423700056707e-178,
   "realisedNotionalGbp": 1.3278864620945916e-178,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 2,
   "tradeDate": "2026-12-27",
   "tradeCount": 321,
   "journal": [
-    {
-      "at": "2026-12-19T00:16:07.566Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 50,
-      "candidateScore": 61,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-19T00:26:09.514Z",
       "action": "ROTATE",
@@ -1661,6 +1653,14 @@
       "notionalGbp": 0,
       "currentScore": 59,
       "candidateScore": 48,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-27T07:03:03.625Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 41,
+      "candidateScore": 42,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
