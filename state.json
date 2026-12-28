@@ -14,16 +14,6 @@
   "tradeCount": 325,
   "journal": [
     {
-      "at": "2026-12-20T02:09:38.374Z",
-      "action": "ROTATE",
-      "from": "DECLAUDE",
-      "to": "JIMMY",
-      "notionalGbp": 0,
-      "currentScore": 35,
-      "candidateScore": 49,
-      "reason": "Risk exit triggered at -16.2% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-12-20T02:19:40.396Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1663,6 +1653,14 @@
       "notionalGbp": 0,
       "currentScore": 0,
       "candidateScore": 48,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-28T17:02:30.637Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 42,
       "reason": "Daily trade cap reached"
     }
   ]
