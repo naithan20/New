@@ -2,27 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-  "currentSymbol": "2027",
-  "entryPriceUsd": 0.0008071,
-  "entryNotionalGbp": 3.5901630613373704e-181,
-  "peakNotionalGbp": 3.804567545981728e-181,
-  "realisedNotionalGbp": 3.644835595266366e-181,
+  "currentToken": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+  "currentSymbol": "warcoin",
+  "entryPriceUsd": 0.001354,
+  "entryNotionalGbp": 3.6092867292261107e-181,
+  "peakNotionalGbp": 3.6092867292261107e-181,
+  "realisedNotionalGbp": 3.6642504865239703e-181,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 1,
+  "tradesToday": 2,
   "tradeDate": "2026-12-29",
-  "tradeCount": 326,
+  "tradeCount": 327,
   "journal": [
-    {
-      "at": "2026-12-20T07:56:23.047Z",
-      "action": "ROTATE",
-      "from": "JIMMY",
-      "to": "ZOGE",
-      "notionalGbp": 0,
-      "currentScore": 22,
-      "candidateScore": 37,
-      "reason": "Risk exit triggered at -14.4% P/L; best eligible destination selected"
-    },
     {
       "at": "2026-12-20T08:06:24.798Z",
       "action": "HOLD",
@@ -1664,6 +1654,16 @@
       "currentScore": 62,
       "candidateScore": 68,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-29T01:20:12.738Z",
+      "action": "ROTATE",
+      "from": "2027",
+      "to": "warcoin",
+      "notionalGbp": 0,
+      "currentScore": 59,
+      "candidateScore": 75,
+      "reason": "Candidate advantage 16 points"
     }
   ]
 }
