@@ -6,21 +6,13 @@
   "currentSymbol": "warcoin",
   "entryPriceUsd": 0.001354,
   "entryNotionalGbp": 3.6092867292261107e-181,
-  "peakNotionalGbp": 3.6092867292261107e-181,
+  "peakNotionalGbp": 5.070061564983799e-181,
   "realisedNotionalGbp": 3.6642504865239703e-181,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 2,
   "tradeDate": "2026-12-29",
   "tradeCount": 327,
   "journal": [
-    {
-      "at": "2026-12-20T08:06:24.798Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 37,
-      "candidateScore": 29,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-12-20T08:16:26.522Z",
       "action": "HOLD",
@@ -1664,6 +1656,14 @@
       "currentScore": 59,
       "candidateScore": 75,
       "reason": "Candidate advantage 16 points"
+    },
+    {
+      "at": "2026-12-29T01:30:14.601Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 90,
+      "candidateScore": 51,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
