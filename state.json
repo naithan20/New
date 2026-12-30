@@ -14,14 +14,6 @@
   "tradeCount": 331,
   "journal": [
     {
-      "at": "2026-12-21T15:16:36.671Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 38,
-      "candidateScore": 56,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-12-21T15:26:38.617Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1667,6 +1659,14 @@
     },
     {
       "at": "2026-12-30T14:36:03.607Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 45,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-30T14:46:06.015Z",
       "action": "HOLD",
       "notionalGbp": 0,
       "currentScore": 0,
