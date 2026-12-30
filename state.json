@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
-  "currentSymbol": "Claudinator",
-  "entryPriceUsd": 0.00108,
-  "entryNotionalGbp": 6.241676411574306e-181,
-  "peakNotionalGbp": 6.241676411574306e-181,
-  "realisedNotionalGbp": 6.336727321395234e-181,
+  "currentToken": "5QzSz4Cwxe3jfQ2r5hdo9GKVsaXX5m45TUhoXnj5pump",
+  "currentSymbol": "DRIPNODE",
+  "entryPriceUsd": 0.00009404,
+  "entryNotionalGbp": 2.3898101459019145e-181,
+  "peakNotionalGbp": 2.3898101459019145e-181,
+  "realisedNotionalGbp": 2.4262031938090504e-181,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 2,
+  "tradesToday": 3,
   "tradeDate": "2026-12-30",
-  "tradeCount": 330,
+  "tradeCount": 331,
   "journal": [
-    {
-      "at": "2026-12-21T00:05:13.602Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 36,
-      "candidateScore": 51,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-21T00:15:15.483Z",
       "action": "HOLD",
@@ -1670,6 +1662,16 @@
       "currentScore": 74,
       "candidateScore": 74,
       "reason": "Risk exit triggered at -21.0% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2026-12-30T06:01:39.321Z",
+      "action": "ROTATE",
+      "from": "Claudinator",
+      "to": "DRIPNODE",
+      "notionalGbp": 0,
+      "currentScore": 48,
+      "candidateScore": 69,
+      "reason": "Risk exit triggered at -60.5% P/L; best eligible destination selected"
     }
   ]
 }
