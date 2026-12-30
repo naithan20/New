@@ -14,16 +14,6 @@
   "tradeCount": 331,
   "journal": [
     {
-      "at": "2026-12-21T22:31:12.747Z",
-      "action": "ROTATE",
-      "from": "FROGBOY",
-      "to": "MISANTHROPIC",
-      "notionalGbp": 0,
-      "currentScore": 23,
-      "candidateScore": 64,
-      "reason": "Risk exit triggered at -79.6% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-12-21T22:41:15.066Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1669,6 +1659,14 @@
       "notionalGbp": 0,
       "currentScore": 0,
       "candidateScore": 65,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-30T21:04:29.292Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 0,
+      "candidateScore": 56,
       "reason": "Daily trade cap reached"
     }
   ]
