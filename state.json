@@ -14,16 +14,6 @@
   "tradeCount": 334,
   "journal": [
     {
-      "at": "2026-12-23T00:22:53.227Z",
-      "action": "ROTATE",
-      "from": "SPILLY",
-      "to": "SYRUP",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 58,
-      "reason": "Risk exit triggered at -99.9% P/L; best eligible destination selected"
-    },
-    {
       "at": "2026-12-23T00:32:56.006Z",
       "action": "HOLD",
       "notionalGbp": 0,
@@ -1665,6 +1655,14 @@
       "notionalGbp": 0,
       "currentScore": 44,
       "candidateScore": 56,
+      "reason": "Daily trade cap reached"
+    },
+    {
+      "at": "2026-12-31T23:47:16.771Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 47,
+      "candidateScore": 65,
       "reason": "Daily trade cap reached"
     }
   ]
