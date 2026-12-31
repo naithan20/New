@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-  "currentSymbol": "ZOGE",
-  "entryPriceUsd": 0.002184,
-  "entryNotionalGbp": 2.79190035355027e-183,
-  "peakNotionalGbp": 2.79190035355027e-183,
-  "realisedNotionalGbp": 2.834416602589107e-183,
+  "currentToken": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+  "currentSymbol": "three",
+  "entryPriceUsd": 0.001114,
+  "entryNotionalGbp": 2.3652139604569387e-183,
+  "peakNotionalGbp": 2.3652139604569387e-183,
+  "realisedNotionalGbp": 2.4012324471644046e-183,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 2,
+  "tradesToday": 3,
   "tradeDate": "2026-12-31",
-  "tradeCount": 333,
+  "tradeCount": 334,
   "journal": [
-    {
-      "at": "2026-12-22T19:52:08.705Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 69,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-12-22T20:02:10.894Z",
       "action": "HOLD",
@@ -1664,6 +1656,16 @@
       "currentScore": 53,
       "candidateScore": 34,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2026-12-31T23:27:12.163Z",
+      "action": "ROTATE",
+      "from": "ZOGE",
+      "to": "three",
+      "notionalGbp": 0,
+      "currentScore": 43,
+      "candidateScore": 45,
+      "reason": "Risk exit triggered at -12.7% P/L; best eligible destination selected"
     }
   ]
 }
