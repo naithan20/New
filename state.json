@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-  "currentSymbol": "three",
-  "entryPriceUsd": 0.001114,
-  "entryNotionalGbp": 2.3652139604569387e-183,
-  "peakNotionalGbp": 2.3652139604569387e-183,
-  "realisedNotionalGbp": 2.4012324471644046e-183,
+  "currentToken": "3gvsqD7KxLLqBBkFd9forUcRDAsvvFM7MVvEWfGrq3FP",
+  "currentSymbol": "ONESTEP",
+  "entryPriceUsd": 0.00003508,
+  "entryNotionalGbp": 1.7408678527506642e-183,
+  "peakNotionalGbp": 1.7408678527506642e-183,
+  "realisedNotionalGbp": 1.7673785307113344e-183,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 0,
+  "tradesToday": 1,
   "tradeDate": "2027-01-01",
-  "tradeCount": 334,
+  "tradeCount": 335,
   "journal": [
-    {
-      "at": "2026-12-23T16:22:54.397Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 83,
-      "candidateScore": 53,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-23T16:32:56.462Z",
       "action": "HOLD",
@@ -1662,6 +1654,16 @@
       "currentScore": 42,
       "candidateScore": 52,
       "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2027-01-01T22:10:25.594Z",
+      "action": "ROTATE",
+      "from": "three",
+      "to": "ONESTEP",
+      "notionalGbp": 0,
+      "currentScore": 51,
+      "candidateScore": 45,
+      "reason": "Risk exit triggered at -24.1% P/L; best eligible destination selected"
     }
   ]
 }
