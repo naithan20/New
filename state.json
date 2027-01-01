@@ -14,14 +14,6 @@
   "tradeCount": 335,
   "journal": [
     {
-      "at": "2026-12-23T16:32:56.462Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 66,
-      "candidateScore": 62,
-      "reason": "No candidate cleared the rotation threshold"
-    },
-    {
       "at": "2026-12-23T21:15:11.613Z",
       "action": "ROTATE",
       "from": "NOCLAUDE",
@@ -1664,6 +1656,14 @@
       "currentScore": 51,
       "candidateScore": 45,
       "reason": "Risk exit triggered at -24.1% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2027-01-01T22:20:27.990Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 21,
+      "candidateScore": 46,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
