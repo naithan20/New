@@ -14,14 +14,6 @@
   "tradeCount": 336,
   "journal": [
     {
-      "at": "2026-12-23T22:05:36.796Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 48,
-      "candidateScore": 53,
-      "reason": "Daily trade cap reached"
-    },
-    {
       "at": "2026-12-24T02:26:51.010Z",
       "action": "ROTATE",
       "from": "GRINCH",
@@ -1664,6 +1656,14 @@
       "currentScore": 0,
       "candidateScore": 48,
       "reason": "Risk exit triggered at -23.1% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2027-01-02T03:30:27.087Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 44,
+      "candidateScore": 27,
+      "reason": "No candidate cleared the rotation threshold"
     }
   ]
 }
