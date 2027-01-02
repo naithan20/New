@@ -2,25 +2,17 @@
   "version": 1,
   "startedAt": "2026-09-06T14:29:47.293Z",
   "startingNotionalGbp": 7,
-  "currentToken": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump",
-  "currentSymbol": "Greg",
-  "entryPriceUsd": 0.00007566,
-  "entryNotionalGbp": 1.0912875057683e-183,
-  "peakNotionalGbp": 1.0912875057683e-183,
-  "realisedNotionalGbp": 1.1079060972267005e-183,
+  "currentToken": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH",
+  "currentSymbol": "AOH",
+  "entryPriceUsd": 0.00003087,
+  "entryNotionalGbp": 8.907251500274875e-184,
+  "peakNotionalGbp": 8.907251500274875e-184,
+  "realisedNotionalGbp": 9.04289492413693e-184,
   "benchmarkStartPriceUsd": 0.00001397,
-  "tradesToday": 2,
+  "tradesToday": 3,
   "tradeDate": "2027-01-02",
-  "tradeCount": 337,
+  "tradeCount": 338,
   "journal": [
-    {
-      "at": "2026-12-24T03:17:00.779Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 40,
-      "candidateScore": 38,
-      "reason": "Daily trade cap reached"
-    },
     {
       "at": "2026-12-24T10:07:21.647Z",
       "action": "HOLD",
@@ -1660,6 +1652,16 @@
       "currentScore": 43,
       "candidateScore": 37,
       "reason": "Risk exit triggered at -13.4% P/L; best eligible destination selected"
+    },
+    {
+      "at": "2027-01-02T11:29:34.767Z",
+      "action": "ROTATE",
+      "from": "Greg",
+      "to": "AOH",
+      "notionalGbp": 0,
+      "currentScore": 35,
+      "candidateScore": 73,
+      "reason": "Risk exit triggered at -15.9% P/L; best eligible destination selected"
     }
   ]
 }
