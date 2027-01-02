@@ -6,23 +6,13 @@
   "currentSymbol": "ZOGE",
   "entryPriceUsd": 0.001651,
   "entryNotionalGbp": 1.2995158067451825e-183,
-  "peakNotionalGbp": 1.3144708644848303e-183,
+  "peakNotionalGbp": 1.3191935142973507e-183,
   "realisedNotionalGbp": 1.319305387558561e-183,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2027-01-02",
   "tradeCount": 336,
   "journal": [
-    {
-      "at": "2026-12-24T02:36:53.177Z",
-      "action": "ROTATE",
-      "from": "Parker",
-      "to": "GRINCH",
-      "notionalGbp": 0,
-      "currentScore": 0,
-      "candidateScore": 41,
-      "reason": "Risk exit triggered at -41.7% P/L; best eligible destination selected"
-    },
     {
       "at": "2026-12-24T02:46:55.067Z",
       "action": "HOLD",
@@ -1660,6 +1650,14 @@
       "action": "HOLD",
       "notionalGbp": 0,
       "currentScore": 45,
+      "candidateScore": 20,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2027-01-02T03:50:31.908Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 44,
       "candidateScore": 20,
       "reason": "No candidate cleared the rotation threshold"
     }
