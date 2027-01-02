@@ -6,21 +6,13 @@
   "currentSymbol": "ZOGE",
   "entryPriceUsd": 0.001651,
   "entryNotionalGbp": 1.2995158067451825e-183,
-  "peakNotionalGbp": 1.3577618210996002e-183,
+  "peakNotionalGbp": 1.394755911297676e-183,
   "realisedNotionalGbp": 1.319305387558561e-183,
   "benchmarkStartPriceUsd": 0.00001397,
   "tradesToday": 1,
   "tradeDate": "2027-01-02",
   "tradeCount": 336,
   "journal": [
-    {
-      "at": "2026-12-24T02:56:57.130Z",
-      "action": "HOLD",
-      "notionalGbp": 0,
-      "currentScore": 23,
-      "candidateScore": 38,
-      "reason": "No candidate cleared the rotation threshold"
-    },
     {
       "at": "2026-12-24T03:06:58.918Z",
       "action": "ROTATE",
@@ -1659,6 +1651,14 @@
       "notionalGbp": 0,
       "currentScore": 46,
       "candidateScore": 36,
+      "reason": "No candidate cleared the rotation threshold"
+    },
+    {
+      "at": "2027-01-02T04:10:36.886Z",
+      "action": "HOLD",
+      "notionalGbp": 0,
+      "currentScore": 47,
+      "candidateScore": 38,
       "reason": "No candidate cleared the rotation threshold"
     }
   ]
